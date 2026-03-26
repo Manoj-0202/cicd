@@ -1,0 +1,24 @@
+
+[ui_runner] Running test: TS_002_TC_001_view_full_profile_navigation_positive...
+
+[ui_runner] No storage_state file found. Expected: C:\Users\RajeshIndlamudi\OneDrive - Testhouse Limited\Desktop\jan_20\Auto_Test_Studio\backend\organizations\org\417-ic\auth\storage.json
+[SmartAI][SemanticEncoder] Using OpenAI embeddings: text-embedding-3-small
+[SmartAI] Page successfully patched with locator wrappers.
+[SmartAI] ML healed best match score: 0.84
+[SmartAI][Return] No locator found for element.
+[SmartAI][Return] No locator found for element.
+[SmartAI][Return] get_by_text('My Profile', exact=True) succeeded (count=1).
+[SmartAI] Healed element by intent ('profile_icon_action'): 'zing2_my_profile_iconbutton_profile_icon_action'
+
+[ui_runner] TS_002_TC_001_view_full_profile_navigation_positive: FAIL
+Details: Unable to click action: profile icon
+
+
+[ui_runner] Skipping TS_002_TC_002_view_full_profile_navigation_negative (tag filter)
+
+
+[ui_runner] Skipping TS_002_TC_003_view_full_profile_navigation_edge (tag filter)
+
+
+[ui_runner] Summary: 1 test(s) failed.
+

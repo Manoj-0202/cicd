@@ -1,21 +1,21 @@
 {
   "runs": [
     {
-      "id": "a8d6071753f343ea81ca74c3f4b40ae8",
-      "timestamp": "2026-03-26T07:19:18Z",
+      "id": "04e25523f57a43f8a852ca9ac8781dae",
+      "timestamp": "2026-03-26T11:20:53Z",
       "total": 1,
-      "duration": 188.32,
+      "duration": 256.92,
       "status_counts": {
         "failed": 1
       },
       "tests": [
         {
-          "name": "TS_002_TC_001_user_login_attempt_positive",
+          "name": "TS_002_TC_001_view_full_profile_navigation_positive",
           "status": "failed",
-          "duration": 188.32,
+          "duration": 256.92,
           "self_healing_actions": 0,
           "feature": "General",
-          "error_message": "CAPTCHA manual input timeout."
+          "error_message": "Unable to click action: profile icon"
         }
       ],
       "self_healing_actions": 0,
@@ -34,29 +34,29 @@
         }
       ],
       "feature_duration": {
-        "General": 188.32
+        "General": 256.92
       },
       "feature_healing_progress": [
         {
           "name": "General",
           "healed_steps": 0,
-          "total_steps": 5,
+          "total_steps": 8,
           "tests": 1
         }
       ],
       "healing_strategies": {},
       "healing_failed_tests": 0,
       "error_causes": {
-        "CAPTCHA manual input timeout.": 1
+        "Unable to click action: profile icon": 1
       }
     }
   ],
   "tests": {
-    "TS_002_TC_001_user_login_attempt_positive": {
-      "name": "TS_002_TC_001_user_login_attempt_positive",
+    "TS_002_TC_001_view_full_profile_navigation_positive": {
+      "name": "TS_002_TC_001_view_full_profile_navigation_positive",
       "runs": [
         {
-          "timestamp": "2026-03-26T07:19:18Z",
+          "timestamp": "2026-03-26T11:20:53Z",
           "status": "failed"
         }
       ],
@@ -78,16 +78,16 @@
     }
   },
   "errors": {
-    "CAPTCHA manual input timeout.": 1
+    "Unable to click action: profile icon": 1
   },
   "healing_strategies": {},
   "feature_healing": {
     "General": {
       "name": "General",
       "healed_steps": 0,
-      "total_steps": 5,
+      "total_steps": 8,
       "runs": 1
     }
   },
-  "last_updated": "2026-03-26T07:19:18Z"
+  "last_updated": "2026-03-26T11:20:53Z"
 }

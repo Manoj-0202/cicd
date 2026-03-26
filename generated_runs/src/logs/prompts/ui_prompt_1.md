@@ -11,13 +11,17 @@ PRIORITY ORDER:
 6. If a needed page-object method does not exist, generate real Playwright code instead of `page.some_page.some_missing_method()`
 
 USER STORY:
-Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login
-And I enter "Hony" in "User Id" field
-And I enter "Vaish@1234" in "Password" field
-And I click on "Sign In" button
+Given I navigate to "https://zingnext.zinghr.com/portal"
+And I enter "testhouse" in the company code field
+And I enter "THI25021303" in "Employee Code"
+And I enter "Nagachetan1819!" in "Password"
+And I click on "Login" button
+And I click on the profile icon
+And I click on "My Profile" button
+And I click on "View Full Profile" button
 
 SITE URL:
-https://pilot.surepay.ndml.in/merchant-online/#/login
+https://zingnext.zinghr.com/portal
 
 ==================================================
 CORE GENERATION POLICY
@@ -161,7 +165,7 @@ ABSOLUTE RULES
    - Do not output comments like `# Expect successful payment` or `# Invalid name` inside the generated tests
 
 7. **Every test must start with**
-   `page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")`
+   `page.goto("https://zingnext.zinghr.com/portal")`
 
 8. **Use exact story values**
    - If the story gives a value, use it exactly
@@ -444,21 +448,51 @@ def test_edge_feature(page):
 ==================================================
 PAGE OBJECT METHODS (ALLOWED POM METHODS)
 ==================================================
-# mcs:
+# zing2:
 - def _find_frame_for_field(page, label=None, placeholder=None):
 - def _click_by_label(page, label):
 - def _enter_value(page, label, value, placeholder=None):
-- def enter_user_id(page, value):
-- def assert_enter_user_id(page, expected: str, timeout: int = 6000):
-- def assert_enter_user_id_visible(page, timeout: int = 6000):
-- def enter_password(page, value):
-- def assert_enter_password(page, expected: str, timeout: int = 6000):
-- def assert_enter_password_visible(page, timeout: int = 6000):
-- def enter_captcha(page, value):
-- def assert_enter_captcha(page, expected: str, timeout: int = 6000):
-- def assert_enter_captcha_visible(page, timeout: int = 6000):
-- def click_sign_in(page):
-- def assert_click_sign_in_visible(page, timeout: int = 6000):
+- def click_my_home(page):
+- def assert_click_my_home_visible(page, timeout: int = 6000):
+- def click_my_growth(page):
+- def assert_click_my_growth_visible(page, timeout: int = 6000):
+- def click_my_social(page):
+- def assert_click_my_social_visible(page, timeout: int = 6000):
+- def enter_what_are_you_looking_for(page, value):
+- def assert_enter_what_are_you_looking_for(page, expected: str, timeout: int = 6000):
+- def assert_enter_what_are_you_looking_for_visible(page, timeout: int = 6000):
+- def click_punch_out(page):
+- def assert_click_punch_out_visible(page, timeout: int = 6000):
+- def click_emp_code(page):
+- def assert_click_emp_code_visible(page, timeout: int = 6000):
+- def click_my_transaction_history(page):
+- def assert_click_my_transaction_history_visible(page, timeout: int = 6000):
+- def click_view_your_pending_actions(page):
+- def assert_click_view_your_pending_actions_visible(page, timeout: int = 6000):
+- def click_view_more(page):
+- def assert_click_view_more_visible(page, timeout: int = 6000):
+- def click_view_job_details(page):
+- def assert_click_view_job_details_visible(page, timeout: int = 6000):
+- def click_team(page):
+- def assert_click_team_visible(page, timeout: int = 6000):
+- def click_apply_leave(page):
+- def assert_click_apply_leave_visible(page, timeout: int = 6000):
+- def click_regularize(page):
+- def assert_click_regularize_visible(page, timeout: int = 6000):
+- def click_apply_outdoor(page):
+- def assert_click_apply_outdoor_visible(page, timeout: int = 6000):
+- def click_personalize(page):
+- def assert_click_personalize_visible(page, timeout: int = 6000):
+- def click_read_more(page):
+- def assert_click_read_more_visible(page, timeout: int = 6000):
+- def click_give_a_badge(page):
+- def assert_click_give_a_badge_visible(page, timeout: int = 6000):
+- def click_profile_icon(page):
+- def assert_click_profile_icon_visible(page, timeout: int = 6000):
+- def click_calendar_icon(page):
+- def assert_click_calendar_icon_visible(page, timeout: int = 6000):
+- def click_search_icon(page):
+- def assert_click_search_icon_visible(page, timeout: int = 6000):
 - def _ci(s):  # case-insensitive canonical
 - def _digits_only(s):
 - def _values_match(actual, expected):
@@ -467,17 +501,26 @@ PAGE OBJECT METHODS (ALLOWED POM METHODS)
 - def _safe_locator_text(locator):
 - def _dismiss_open_dropdowns(page):
 - def _placeholder_variants(label, placeholder=None):
+- def _editable_locator(locator):
+- def _fill_locator(locator, value):
 - def _xpath_literal(text):
 - def _select_timeout_ms():
 - def _select_fast_mode():
 - def _select_by_label(page, label, value):
+# zing3:
+
 
 ==================================================
 EXTRA STORY STEP HINTS
 ==================================================
-    - [main] enter "Hony"
-    - [main] enter "Vaish@1234"
-    - [main] click "Sign In"
+    - [main] navigate "https://zingnext.zinghr.com/portal"
+    - [main] enter "testhouse"
+    - [main] enter "THI25021303"
+    - [main] enter "Nagachetan1819!"
+    - [main] click "Login"
+    - [main] click
+    - [main] click "My Profile"
+    - [main] click "View Full Profile"
 
 ==================================================
 FINAL GENERATION INSTRUCTIONS

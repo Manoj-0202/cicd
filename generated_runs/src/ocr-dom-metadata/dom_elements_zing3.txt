@@ -1,0 +1,3368 @@
+All DOM elements
+Element 1:
+  page_name:      zing3
+  tag_name:       div
+  text:           For support email us at support@zinghr.com
+            
+                English
+                Hindi
+                Bangla
+                Sinhala
+                Arabic
+            
+
+
+            
+                
+                    
+                        
+                            
+                                
+                            
+                            
+                            
+                                
+                                    Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+                                
+
+                            
+                        
+                        
+                            
+                        
+                    
+                
+            
+            
+            
+
+            
+            
+                
+                    
+                        Chat with ZingBot
+  id:             
+  class:          user-loginPage bg
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'user-loginPage bg'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="user-loginPage bg">
+        <div id="ProgressBarParent">
+        </div>
+        <div class="heightfull bs-re
+------------------------------------------------------------
+Element 2:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             ProgressBarParent
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'ProgressBarParent'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div id="ProgressBarParent">
+        </div>
+------------------------------------------------------------
+Element 3:
+  page_name:      zing3
+  tag_name:       div
+  text:           For support email us at support@zinghr.com
+            
+                English
+                Hindi
+                Bangla
+                Sinhala
+                Arabic
+            
+
+
+            
+                
+                    
+                        
+                            
+                                
+                            
+                            
+                            
+                                
+                                    Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+                                
+
+                            
+                        
+                        
+                            
+                        
+                    
+                
+            
+            
+            
+
+            
+            
+                
+                    
+                        Chat with ZingBot
+  id:             
+  class:          heightfull bs-reset
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'heightfull bs-reset'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="heightfull bs-reset">
+            <div class="footerSupport">For support email us at <a href="mailto:support
+------------------------------------------------------------
+Element 4:
+  page_name:      zing3
+  tag_name:       div
+  text:           For support email us at support@zinghr.com
+  id:             
+  class:          footerSupport
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'footerSupport'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="footerSupport">For support email us at <a href="mailto:support@zinghr.com">support@zinghr.com</a></div>
+------------------------------------------------------------
+Element 5:
+  page_name:      zing3
+  tag_name:       a
+  text:           support@zinghr.com
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'href': 'mailto:support@zinghr.com'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a href="mailto:support@zinghr.com">support@zinghr.com</a>
+------------------------------------------------------------
+Element 6:
+  page_name:      zing3
+  tag_name:       select
+  text:           English
+                Hindi
+                Bangla
+                Sinhala
+                Arabic
+  id:             drpLanguageList
+  class:          language-select
+  value:          English
+  placeholder:    
+  type:           select-one
+  attributes:     {'id': 'drpLanguageList', 'class': 'language-select', 'style': 'display: none;'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <select id="drpLanguageList" class="language-select" style="display: none;">
+                <option value="English" cla
+------------------------------------------------------------
+Element 7:
+  page_name:      zing3
+  tag_name:       option
+  text:           English
+  id:             
+  class:          multilingual_h
+  value:          English
+  placeholder:    
+  type:           
+  attributes:     {'value': 'English', 'class': 'multilingual_h', 'data-languagetext': 'english'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <option value="English" class="multilingual_h" data-languagetext="english">English</option>
+------------------------------------------------------------
+Element 8:
+  page_name:      zing3
+  tag_name:       option
+  text:           Hindi
+  id:             
+  class:          multilingual_h
+  value:          Hindi
+  placeholder:    
+  type:           
+  attributes:     {'value': 'Hindi', 'class': 'multilingual_h', 'data-languagetext': 'hindi'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <option value="Hindi" class="multilingual_h" data-languagetext="hindi">Hindi</option>
+------------------------------------------------------------
+Element 9:
+  page_name:      zing3
+  tag_name:       option
+  text:           Bangla
+  id:             
+  class:          multilingual_h
+  value:          Bangla
+  placeholder:    
+  type:           
+  attributes:     {'value': 'Bangla', 'class': 'multilingual_h', 'data-languagetext': 'bangla'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <option value="Bangla" class="multilingual_h" data-languagetext="bangla">Bangla</option>
+------------------------------------------------------------
+Element 10:
+  page_name:      zing3
+  tag_name:       option
+  text:           Sinhala
+  id:             
+  class:          multilingual_h
+  value:          Sinhala
+  placeholder:    
+  type:           
+  attributes:     {'value': 'Sinhala', 'class': 'multilingual_h', 'data-languagetext': 'sinhala'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <option value="Sinhala" class="multilingual_h" data-languagetext="sinhala">Sinhala</option>
+------------------------------------------------------------
+Element 11:
+  page_name:      zing3
+  tag_name:       option
+  text:           Arabic
+  id:             
+  class:          multilingual_h
+  value:          Arabic
+  placeholder:    
+  type:           
+  attributes:     {'value': 'Arabic', 'class': 'multilingual_h', 'data-languagetext': 'arabic'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <option value="Arabic" class="multilingual_h" data-languagetext="arabic">Arabic</option>
+------------------------------------------------------------
+Element 12:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+  id:             login-box
+  class:          col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right login-container whitebg bs-reset
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right login-container whitebg bs-reset', 'id': 'login-box'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right login-container whitebg bs-reset" id="login-box">
+          
+------------------------------------------------------------
+Element 13:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+  id:             
+  class:          login-content
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'login-content'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="login-content">
+                    <div class="loginPanelHeader">
+                        <div class="form-
+------------------------------------------------------------
+Element 14:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+  id:             
+  class:          loginPanelHeader
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'loginPanelHeader'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="loginPanelHeader">
+                        <div class="form-container">
+                            <div cla
+------------------------------------------------------------
+Element 15:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+  id:             
+  class:          form-container
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'form-container'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="form-container">
+                            <div class="text-center">
+                                <span
+------------------------------------------------------------
+Element 16:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          text-center
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'text-center'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="text-center">
+                                <span class="zingHRLogo multilingual_h" data-languagetext=""><
+------------------------------------------------------------
+Element 17:
+  page_name:      zing3
+  tag_name:       span
+  text:           
+  id:             
+  class:          zingHRLogo multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'zingHRLogo multilingual_h', 'data-languagetext': ''}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <span class="zingHRLogo multilingual_h" data-languagetext=""></span>
+------------------------------------------------------------
+Element 18:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+                                
+                                
+                                    
+                                    Company Code
+                                
+                                
+                                    
+                                    Employee Code
+                                
+                                
+                                    
+                                    
+                                    Password
+                                
+                                
+
+
+
+
+
+
+
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+
+
+                                
+                                    
+                                        
+                                            
+                                                
+                                                Remember Me
+                                            
+                                        
+                                        
+                                        
+                                    
+                                
+                                
+                                
+                                    
+                                    
+                                    Login
+                                
+
+                                
+                                    Punch In
+                                
+                                
+                                    Punch Out
+                                
+                                
+                                    Unlock Account
+                                
+                                
+                                    Forgot Password?
+  id:             
+  class:          login-section text-center clearfix CredentialsDiv
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'login-section text-center clearfix CredentialsDiv'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="login-section text-center clearfix CredentialsDiv">
+                                <div class="mb15">
+     
+------------------------------------------------------------
+Element 19:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+  id:             
+  class:          mb15
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'mb15'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="mb15">
+                                    <label class="login-text multilingual_h" data-languagetext="login
+------------------------------------------------------------
+Element 20:
+  page_name:      zing3
+  tag_name:       label
+  text:           Login
+  id:             
+  class:          login-text multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'login-text multilingual_h', 'data-languagetext': 'login'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <label class="login-text multilingual_h" data-languagetext="login">Login</label>
+------------------------------------------------------------
+Element 21:
+  page_name:      zing3
+  tag_name:       div
+  text:           Company Code
+  id:             
+  class:          formTextField formTextField-floating-label is-upgraded
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField formTextField-floating-label is-upgraded'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="formTextField formTextField-floating-label is-upgraded">
+                                    <input class="f
+------------------------------------------------------------
+Element 22:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             txtCompanyCode
+  class:          formTextField-input required
+  value:          
+  placeholder:    
+  type:           text
+  attributes:     {'class': 'formTextField-input required', 'id': 'txtCompanyCode', 'tabindex': '1', 'maxlength': '30', 'autocomplete': 'off'}
+  enable?         True
+  visible?        True
+  editable?       True
+  label_text:     
+  HTML:           <input class="formTextField-input required" id="txtCompanyCode" tabindex="1" maxlength="30" autocomplete="off">
+------------------------------------------------------------
+Element 23:
+  page_name:      zing3
+  tag_name:       label
+  text:           Company Code
+  id:             
+  class:          formTextField-label multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField-label multilingual_h', 'for': 'sample2', 'data-languagetext': 'company code'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <label class="formTextField-label multilingual_h" for="sample2" data-languagetext="company code">Company Code</label>
+------------------------------------------------------------
+Element 24:
+  page_name:      zing3
+  tag_name:       div
+  text:           Employee Code
+  id:             
+  class:          formTextField formTextField-floating-label is-upgraded
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField formTextField-floating-label is-upgraded'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="formTextField formTextField-floating-label is-upgraded">
+                                    <input class="f
+------------------------------------------------------------
+Element 25:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             txtEmpCode
+  class:          formTextField-input required
+  value:          
+  placeholder:    
+  type:           text
+  attributes:     {'class': 'formTextField-input required', 'id': 'txtEmpCode', 'tabindex': '2', 'maxlength': '15', 'autocomplete': 'off'}
+  enable?         True
+  visible?        True
+  editable?       True
+  label_text:     
+  HTML:           <input class="formTextField-input required" id="txtEmpCode" tabindex="2" maxlength="15" autocomplete="off">
+------------------------------------------------------------
+Element 26:
+  page_name:      zing3
+  tag_name:       label
+  text:           Employee Code
+  id:             
+  class:          formTextField-label multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField-label multilingual_h', 'for': 'sample2', 'data-languagetext': 'employee code'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <label class="formTextField-label multilingual_h" for="sample2" data-languagetext="employee code">Employee Code</label>
+------------------------------------------------------------
+Element 27:
+  page_name:      zing3
+  tag_name:       div
+  text:           Password
+  id:             
+  class:          formTextField formTextField-floating-label is-upgraded
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField formTextField-floating-label is-upgraded'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="formTextField formTextField-floating-label is-upgraded">
+                                    <input class="f
+------------------------------------------------------------
+Element 28:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             txtPassword
+  class:          formTextField-input required
+  value:          
+  placeholder:    
+  type:           password
+  attributes:     {'class': 'formTextField-input required', 'type': 'password', 'id': 'txtPassword', 'tabindex': '3', 'maxlength': '24', 'autocomplete': 'off'}
+  enable?         True
+  visible?        True
+  editable?       True
+  label_text:     
+  HTML:           <input class="formTextField-input required" type="password" id="txtPassword" tabindex="3" maxlength="24" autocomplete="o
+------------------------------------------------------------
+Element 29:
+  page_name:      zing3
+  tag_name:       span
+  text:           
+  id:             
+  class:          showpass multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'toggle': '#password-field', 'class': 'showpass multilingual_h', 'data-languagetext': ''}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <span toggle="#password-field" class="showpass multilingual_h" data-languagetext=""></span>
+------------------------------------------------------------
+Element 30:
+  page_name:      zing3
+  tag_name:       label
+  text:           Password
+  id:             
+  class:          formTextField-label multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField-label multilingual_h', 'for': 'sample2', 'data-languagetext': 'password'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <label class="formTextField-label multilingual_h" for="sample2" data-languagetext="password">Password</label>
+------------------------------------------------------------
+Element 31:
+  page_name:      zing3
+  tag_name:       form
+  text:           //<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+
+
+
+
+	
+	
+	
+
+                                    
+                                        
+                                        
+                                        
+                                        Captcha validation is required.
+                                    
+                                    
+                                        
+                                            
+                                                
+                                            
+                                            
+                                            
+                                                
+                                        
+
+
+                                    
+                                
+
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+
+
+
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+
+
+
+
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+  id:             form1
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'method': 'post', 'action': './login.aspx', 'onsubmit': 'javascript:return WebForm_OnSubmit();', 'id': 'form1'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <form method="post" action="./login.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="form1">
+<div class="aspNe
+------------------------------------------------------------
+Element 32:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          aspNetHidden
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'aspNetHidden'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="JPdaPZ20sTEmbPfnMFIkPPZvp8wkq
+------------------------------------------------------------
+Element 33:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             __VIEWSTATE
+  class:          
+  value:          JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyHrH2ulQOYXrBG6kF7JakVlank1sgziMPZoTUT6lukN4dlSA8GX/o=
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'name': '__VIEWSTATE', 'id': '__VIEWSTATE', 'value': 'JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyHrH2ulQOYXrBG6kF7JakVlank1sgziMPZoTUT6lukN4dlSA8GX/o='}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyH
+------------------------------------------------------------
+Element 34:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript', 'async': '', 'charset': 'utf-8', 'src': 'https://www.gstatic.com/recaptcha/releases/79clEdOi5xQbrrpL2L8kGmK3/recaptcha__en.js', 'crossorigin': 'anonymous', 'integrity': 'sha384-8ttzcqn1x3spzHELLkLBHjQJV6/TydNHFuVP0+hKYrIsPW/qumOm8LQWdez/Qzbi'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript" async="" charset="utf-8" src="https://www.gstatic.com/recaptcha/releases/79clEdOi5xQbrrpL
+------------------------------------------------------------
+Element 35:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'src': '/2015/WebResource.axd?d=L8EutVy-26iGKWzzLyelzqPIDNBmWeXHUEk4UnmECq62IgFd2_t3dfUpXUwNMb987LYDDI6gwrDi4t4DGJV8ljakV1cZsmxDbCQGcFpNMwA1&t=638901969720898773', 'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="/2015/WebResource.axd?d=L8EutVy-26iGKWzzLyelzqPIDNBmWeXHUEk4UnmECq62IgFd2_t3dfUpXUwNMb987LYDDI6gwrDi4t4DGJV
+------------------------------------------------------------
+Element 36:
+  page_name:      zing3
+  tag_name:       script
+  text:           //<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() == false) return false;
+return true;
+}
+//]]>
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+//<![CDATA[
+function WebForm_OnSubmit() {
+if (typeof(ValidatorOnSubmit) == "function" &&
+------------------------------------------------------------
+Element 37:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          aspNetHidden
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'aspNetHidden'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="11E3B93E"
+------------------------------------------------------------
+Element 38:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             __VIEWSTATEGENERATOR
+  class:          
+  value:          11E3B93E
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'name': '__VIEWSTATEGENERATOR', 'id': '__VIEWSTATEGENERATOR', 'value': '11E3B93E'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="11E3B93E">
+------------------------------------------------------------
+Element 39:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             __VIEWSTATEENCRYPTED
+  class:          
+  value:          
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'name': '__VIEWSTATEENCRYPTED', 'id': '__VIEWSTATEENCRYPTED', 'value': ''}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="">
+------------------------------------------------------------
+Element 40:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             __EVENTVALIDATION
+  class:          
+  value:          XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTremUMn2H/spHhcF6l+6ReQ3iuDO3qa2wgKItJuszyBwaXEldW1HiUbk8SDmk82vwJBIwHf2eu/5WfU8pKF/MJRRyuJyP1d8rgyCK6fy4Ptbg==
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'name': '__EVENTVALIDATION', 'id': '__EVENTVALIDATION', 'value': 'XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTremUMn2H/spHhcF6l+6ReQ3iuDO3qa2wgKItJuszyBwaXEldW1HiUbk8SDmk82vwJBIwHf2eu/5WfU8pKF/MJRRyuJyP1d8rgyCK6fy4Ptbg=='}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTre
+------------------------------------------------------------
+Element 41:
+  page_name:      zing3
+  tag_name:       div
+  text:           Captcha validation is required.
+  id:             dvgoogle
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'dvgoogle'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div id="dvgoogle">
+                                        <div id="dvCaptcha" class="pt10">
+                          
+------------------------------------------------------------
+Element 42:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             dvCaptcha
+  class:          pt10
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'dvCaptcha', 'class': 'pt10'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div id="dvCaptcha" class="pt10">
+                                        </div>
+------------------------------------------------------------
+Element 43:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             txtCaptcha
+  class:          
+  value:          
+  placeholder:    
+  type:           text
+  attributes:     {'name': 'txtCaptcha', 'type': 'text', 'id': 'txtCaptcha', 'style': 'display: none'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input name="txtCaptcha" type="text" id="txtCaptcha" style="display: none">
+------------------------------------------------------------
+Element 44:
+  page_name:      zing3
+  tag_name:       span
+  text:           Captcha validation is required.
+  id:             rfvCaptcha
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'rfvCaptcha', 'style': 'color:Red;display:none;', 'class': 'multilingual_h', 'data-languagetext': 'captcha validation is required.'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <span id="rfvCaptcha" style="color:Red;display:none;" class="multilingual_h" data-languagetext="captcha validation is re
+------------------------------------------------------------
+Element 45:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             dvCustom
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'dvCustom', 'style': 'display: none;'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div id="dvCustom" style="display: none;">
+                                        <div class="clearfix">
+              
+------------------------------------------------------------
+Element 46:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          clearfix
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'clearfix'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="clearfix">
+                                            <div class="captchaInputField">
+                     
+------------------------------------------------------------
+Element 47:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          captchaInputField
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'captchaInputField'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="captchaInputField">
+                                                <input class="formTextField-input" type=
+------------------------------------------------------------
+Element 48:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             txtnumber
+  class:          formTextField-input
+  value:          
+  placeholder:    
+  type:           text
+  attributes:     {'class': 'formTextField-input', 'type': 'text', 'id': 'txtnumber', 'tabindex': '4', 'maxlength': '6'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input class="formTextField-input" type="text" id="txtnumber" tabindex="4" maxlength="6">
+------------------------------------------------------------
+Element 49:
+  page_name:      zing3
+  tag_name:       iframe
+  text:           
+  id:             miniBrowser
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'miniBrowser', 'frameborder': '0', 'scrolling': 'no', 'height': '60', 'width': '140', 'style': 'float: left;', 'src': 'Captcha.aspx'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <iframe id="miniBrowser" frameborder="0" scrolling="no" height="60" width="140" style="float: left;" src="Captcha.aspx">
+------------------------------------------------------------
+Element 50:
+  page_name:      zing3
+  tag_name:       a
+  text:           
+  id:             btnReCap
+  class:          captchaRefreshBtn
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'captchaRefreshBtn', 'id': 'btnReCap', 'aria-hidden': 'true'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <a class="captchaRefreshBtn" id="btnReCap" aria-hidden="true">
+                                                <img src=
+------------------------------------------------------------
+Element 51:
+  page_name:      zing3
+  tag_name:       img
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': '../../App_Themes/Images/Custom/ZingHR/refresh.png'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <img src="../../App_Themes/Images/Custom/ZingHR/refresh.png">
+------------------------------------------------------------
+Element 52:
+  page_name:      zing3
+  tag_name:       script
+  text:           //<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]]>
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+//<![CDATA[
+var Page_Validators =  new Array(document.getElementById("rfvCaptcha"));
+//]
+------------------------------------------------------------
+Element 53:
+  page_name:      zing3
+  tag_name:       script
+  text:           //<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getElementById("rfvCaptcha");
+rfvCaptcha.controltovalidate = "txtCaptcha";
+rfvCaptcha.errormessage = "Captcha validation is required.";
+rfvCaptcha.display = "Dynamic";
+rfvCaptcha.evaluationfunction = "RequiredFieldValidatorEvaluateIsValid";
+rfvCaptcha.initialvalue = "";
+//]]>
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+//<![CDATA[
+var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : document.getEle
+------------------------------------------------------------
+Element 54:
+  page_name:      zing3
+  tag_name:       script
+  text:           //<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function") {
+    ValidatorOnLoad();
+}
+
+function ValidatorOnSubmit() {
+    if (Page_ValidationActive) {
+        return ValidatorCommonOnSubmit();
+    }
+    else {
+        return true;
+    }
+}
+        //]]>
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+//<![CDATA[
+
+var Page_ValidationActive = false;
+if (typeof(ValidatorOnLoad) == "function
+------------------------------------------------------------
+Element 55:
+  page_name:      zing3
+  tag_name:       div
+  text:           Remember Me
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div>
+                                    <div class="clearfix pt10">
+                                        <div class
+------------------------------------------------------------
+Element 56:
+  page_name:      zing3
+  tag_name:       div
+  text:           Remember Me
+  id:             
+  class:          clearfix pt10
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'clearfix pt10'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="clearfix pt10">
+                                        <div class="col-md-6 col-sm-6 col-xs-6 p0">
+        
+------------------------------------------------------------
+Element 57:
+  page_name:      zing3
+  tag_name:       div
+  text:           Remember Me
+  id:             
+  class:          col-md-6 col-sm-6 col-xs-6 p0
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'col-md-6 col-sm-6 col-xs-6 p0'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="col-md-6 col-sm-6 col-xs-6 p0">
+                                            <label class="formCheckbox multi
+------------------------------------------------------------
+Element 58:
+  page_name:      zing3
+  tag_name:       label
+  text:           Remember Me
+  id:             
+  class:          formCheckbox multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formCheckbox multilingual_h', 'data-languagetext': 'remember me'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <label class="formCheckbox multilingual_h" data-languagetext="remember me">
+                                            
+------------------------------------------------------------
+Element 59:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             chkRemember
+  class:          
+  value:          on
+  placeholder:    
+  type:           checkbox
+  attributes:     {'type': 'checkbox', 'id': 'chkRemember', 'tabindex': '4'}
+  enable?         True
+  visible?        True
+  editable?       True
+  label_text:     
+  HTML:           <input type="checkbox" id="chkRemember" tabindex="4">
+------------------------------------------------------------
+Element 60:
+  page_name:      zing3
+  tag_name:       span
+  text:           Remember Me
+  id:             
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'multilingual_h', 'data-languagetext': 'remember me'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <span class="multilingual_h" data-languagetext="remember me">Remember Me</span>
+------------------------------------------------------------
+Element 61:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          col-md-6 col-sm-6 col-xs-6 p0 text-right
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'col-md-6 col-sm-6 col-xs-6 p0 text-right'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="col-md-6 col-sm-6 col-xs-6 p0 text-right">
+                                        </div>
+------------------------------------------------------------
+Element 62:
+  page_name:      zing3
+  tag_name:       br
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <br>
+------------------------------------------------------------
+Element 63:
+  page_name:      zing3
+  tag_name:       div
+  text:           Login
+  id:             
+  class:          text-center clearfix
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'text-center clearfix'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="text-center clearfix">
+                                    <input type="hidden" id="Latitude">
+             
+------------------------------------------------------------
+Element 64:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             Latitude
+  class:          
+  value:          
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'id': 'Latitude'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" id="Latitude">
+------------------------------------------------------------
+Element 65:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             Longitude
+  class:          
+  value:          
+  placeholder:    
+  type:           hidden
+  attributes:     {'type': 'hidden', 'id': 'Longitude'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="hidden" id="Longitude">
+------------------------------------------------------------
+Element 66:
+  page_name:      zing3
+  tag_name:       button
+  text:           Login
+  id:             btnLogin
+  class:          btn loginBtn multilingual_h
+  value:          
+  placeholder:    
+  type:           submit
+  attributes:     {'class': 'btn loginBtn multilingual_h', 'id': 'btnLogin', 'tabindex': '6', 'data-languagetext': 'submit'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     Login
+  HTML:           <button class="btn loginBtn multilingual_h" id="btnLogin" tabindex="6" data-languagetext="submit">Login</button>
+------------------------------------------------------------
+Element 67:
+  page_name:      zing3
+  tag_name:       div
+  text:           Punch In
+  id:             
+  class:          pt10 w50 text-left
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'pt10 w50 text-left'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="pt10 w50 text-left">
+                                    <button class="btn PunchBtn PunchButton ml0  multil
+------------------------------------------------------------
+Element 68:
+  page_name:      zing3
+  tag_name:       button
+  text:           Punch In
+  id:             
+  class:          btn PunchBtn PunchButton ml0  multilingual_h
+  value:          
+  placeholder:    
+  type:           submit
+  attributes:     {'class': 'btn PunchBtn PunchButton ml0  multilingual_h', 'data-status': 'PUNCHIN', 'tabindex': '6', 'data-languagetext': 'punch in'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     Punch In
+  HTML:           <button class="btn PunchBtn PunchButton ml0  multilingual_h" data-status="PUNCHIN" tabindex="6" data-languagetext="punch
+------------------------------------------------------------
+Element 69:
+  page_name:      zing3
+  tag_name:       div
+  text:           Punch Out
+  id:             
+  class:          pt10 w50 text-right
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'pt10 w50 text-right'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="pt10 w50 text-right">
+                                    <button class="btn PunchBtn PunchButton  multiling
+------------------------------------------------------------
+Element 70:
+  page_name:      zing3
+  tag_name:       button
+  text:           Punch Out
+  id:             
+  class:          btn PunchBtn PunchButton  multilingual_h
+  value:          
+  placeholder:    
+  type:           submit
+  attributes:     {'class': 'btn PunchBtn PunchButton  multilingual_h', 'data-status': 'PUNCHOUT', 'tabindex': '7', 'data-languagetext': 'punch out'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     Punch Out
+  HTML:           <button class="btn PunchBtn PunchButton  multilingual_h" data-status="PUNCHOUT" tabindex="7" data-languagetext="punch ou
+------------------------------------------------------------
+Element 71:
+  page_name:      zing3
+  tag_name:       div
+  text:           Unlock Account
+  id:             
+  class:          pt20 w50 text-center
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'pt20 w50 text-center'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="pt20 w50 text-center">
+                                    <a href="#" class="forgotPassword multilingual_h"
+------------------------------------------------------------
+Element 72:
+  page_name:      zing3
+  tag_name:       a
+  text:           Unlock Account
+  id:             btnUnlock
+  class:          forgotPassword multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'href': '#', 'class': 'forgotPassword multilingual_h', 'id': 'btnUnlock', 'data-languagetext': 'Unlock Account', 'tabindex': '8'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a href="#" class="forgotPassword multilingual_h" id="btnUnlock" data-languagetext="Unlock Account" tabindex="8">Unlock 
+------------------------------------------------------------
+Element 73:
+  page_name:      zing3
+  tag_name:       div
+  text:           Forgot Password?
+  id:             
+  class:          pt20 w50 text-center
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'pt20 w50 text-center'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="pt20 w50 text-center">
+                                    <a href="#" class="forgotPassword multilingual_h"
+------------------------------------------------------------
+Element 74:
+  page_name:      zing3
+  tag_name:       a
+  text:           Forgot Password?
+  id:             btnForgot
+  class:          forgotPassword multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'href': '#', 'class': 'forgotPassword multilingual_h', 'id': 'btnForgot', 'data-languagetext': 'forgot password?', 'tabindex': '8'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a href="#" class="forgotPassword multilingual_h" id="btnForgot" data-languagetext="forgot password?" tabindex="8">Forgo
+------------------------------------------------------------
+Element 75:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          text-center
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'text-center'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="text-center">
+                            <a class="IOSImg vAlignMid" href="https://itunes.apple.com/in/app/
+------------------------------------------------------------
+Element 76:
+  page_name:      zing3
+  tag_name:       a
+  text:           
+  id:             
+  class:          IOSImg vAlignMid
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'IOSImg vAlignMid', 'href': 'https://itunes.apple.com/in/app/zinghr/id967984663?mt=8', 'target': '_blank'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a class="IOSImg vAlignMid" href="https://itunes.apple.com/in/app/zinghr/id967984663?mt=8" target="_blank"></a>
+------------------------------------------------------------
+Element 77:
+  page_name:      zing3
+  tag_name:       a
+  text:           
+  id:             
+  class:          AndrImg vAlignMid ml5
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'AndrImg vAlignMid ml5', 'href': 'https://play.google.com/store/apps/details?id=com.zinghr.app&hl=en', 'target': '_blank'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a class="AndrImg vAlignMid ml5" href="https://play.google.com/store/apps/details?id=com.zinghr.app&amp;hl=en" target="_
+------------------------------------------------------------
+Element 78:
+  page_name:      zing3
+  tag_name:       div
+  text:           Chat with ZingBot
+  id:             
+  class:          chatboat-container
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'chatboat-container'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="chatboat-container">
+                <div class="box border primary chat-window">
+                    <div c
+------------------------------------------------------------
+Element 79:
+  page_name:      zing3
+  tag_name:       div
+  text:           Chat with ZingBot
+  id:             
+  class:          box border primary chat-window
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'box border primary chat-window'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="box border primary chat-window">
+                    <div class="box-title">
+                        <h4 cla
+------------------------------------------------------------
+Element 80:
+  page_name:      zing3
+  tag_name:       div
+  text:           Chat with ZingBot
+  id:             
+  class:          box-title
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'box-title'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="box-title">
+                        <h4 class="multilingual_h" data-languagetext="chat with zingbot"><span c
+------------------------------------------------------------
+Element 81:
+  page_name:      zing3
+  tag_name:       h4
+  text:           Chat with ZingBot
+  id:             
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'multilingual_h', 'data-languagetext': 'chat with zingbot'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <h4 class="multilingual_h" data-languagetext="chat with zingbot"><span class="chatChatImg vAlignMid multilingual_h" data
+------------------------------------------------------------
+Element 82:
+  page_name:      zing3
+  tag_name:       span
+  text:           
+  id:             
+  class:          chatChatImg vAlignMid multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'chatChatImg vAlignMid multilingual_h', 'data-languagetext': ''}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <span class="chatChatImg vAlignMid multilingual_h" data-languagetext=""></span>
+------------------------------------------------------------
+Element 83:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          tools
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'tools'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="tools">
+                            <a href="javascript:;" class="expand">
+                                <
+------------------------------------------------------------
+Element 84:
+  page_name:      zing3
+  tag_name:       a
+  text:           
+  id:             
+  class:          expand
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'href': 'javascript:;', 'class': 'expand'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <a href="javascript:;" class="expand">
+                                <span class="chatArrDownImg vAlignMid multilingua
+------------------------------------------------------------
+Element 85:
+  page_name:      zing3
+  tag_name:       span
+  text:           
+  id:             
+  class:          chatArrDownImg vAlignMid multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'chatArrDownImg vAlignMid multilingual_h', 'data-languagetext': ''}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <span class="chatArrDownImg vAlignMid multilingual_h" data-languagetext=""></span>
+------------------------------------------------------------
+Element 86:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          box-body big
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'box-body big', 'style': 'padding: 0; display: none;'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="box-body big" style="padding: 0; display: none;">
+                        <div class="clearfix">
+           
+------------------------------------------------------------
+Element 87:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          clearfix
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'clearfix'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="clearfix">
+                            <iframe id="botIframe" src="" width="100%" frameborder="0" height="50
+------------------------------------------------------------
+Element 88:
+  page_name:      zing3
+  tag_name:       iframe
+  text:           
+  id:             botIframe
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'botIframe', 'src': '', 'width': '100%', 'frameborder': '0', 'height': '500px'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <iframe id="botIframe" src="" width="100%" frameborder="0" height="500px"></iframe>
+------------------------------------------------------------
+Element 89:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          divide-20
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'divide-20'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="divide-20"></div>
+------------------------------------------------------------
+Element 90:
+  page_name:      zing3
+  tag_name:       div
+  text:           ×
+                    
+                        
+                            
+                                
+                                OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+                            
+                        
+                        
+                            Enter OTP sent on your registered mobile number.
+  id:             OTPModal
+  class:          modal fade
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'OTPModal', 'class': 'modal fade', 'role': 'dialog', 'data-backdrop': 'static'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div id="OTPModal" class="modal fade" role="dialog" data-backdrop="static">
+        <div class="modal-dialog">
+         
+------------------------------------------------------------
+Element 91:
+  page_name:      zing3
+  tag_name:       div
+  text:           ×
+                    
+                        
+                            
+                                
+                                OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+                            
+                        
+                        
+                            Enter OTP sent on your registered mobile number.
+  id:             
+  class:          modal-dialog
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'modal-dialog'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="modal-dialog">
+            <!-- Modal content-->
+            <div class="modal-content" width="500px">
+     
+------------------------------------------------------------
+Element 92:
+  page_name:      zing3
+  tag_name:       div
+  text:           ×
+                    
+                        
+                            
+                                
+                                OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+                            
+                        
+                        
+                            Enter OTP sent on your registered mobile number.
+  id:             
+  class:          modal-content
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'modal-content', 'width': '500px'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="modal-content" width="500px">
+                <div class="modal-body">
+                    <button type="but
+------------------------------------------------------------
+Element 93:
+  page_name:      zing3
+  tag_name:       div
+  text:           ×
+                    
+                        
+                            
+                                
+                                OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+                            
+                        
+                        
+                            Enter OTP sent on your registered mobile number.
+  id:             
+  class:          modal-body
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'modal-body'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="modal-body">
+                    <button type="button" class="close multilingual_h" data-dismiss="modal" dat
+------------------------------------------------------------
+Element 94:
+  page_name:      zing3
+  tag_name:       button
+  text:           ×
+  id:             
+  class:          close multilingual_h
+  value:          
+  placeholder:    
+  type:           button
+  attributes:     {'type': 'button', 'class': 'close multilingual_h', 'data-dismiss': 'modal', 'data-languagetext': '×'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     ×
+  HTML:           <button type="button" class="close multilingual_h" data-dismiss="modal" data-languagetext="×">×</button>
+------------------------------------------------------------
+Element 95:
+  page_name:      zing3
+  tag_name:       center
+  text:           OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+                            
+                        
+                        
+                            Enter OTP sent on your registered mobile number.
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <center>
+                        <div style="display: inline-flex">
+                            <div class="formTextFiel
+------------------------------------------------------------
+Element 96:
+  page_name:      zing3
+  tag_name:       div
+  text:           OTP
+                            
+                            
+                                Submit
+                                Resend OTP
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'style': 'display: inline-flex'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div style="display: inline-flex">
+                            <div class="formTextField formTextField-floating-label is
+------------------------------------------------------------
+Element 97:
+  page_name:      zing3
+  tag_name:       div
+  text:           OTP
+  id:             
+  class:          formTextField formTextField-floating-label is-upgraded
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField formTextField-floating-label is-upgraded', 'style': 'width: 175px'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="formTextField formTextField-floating-label is-upgraded" style="width: 175px">
+                              
+------------------------------------------------------------
+Element 98:
+  page_name:      zing3
+  tag_name:       input
+  text:           
+  id:             OTP
+  class:          formTextField-input required numeric
+  value:          
+  placeholder:    
+  type:           text
+  attributes:     {'type': 'text', 'class': 'formTextField-input required numeric', 'id': 'OTP', 'maxlength': '6'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <input type="text" class="formTextField-input required numeric" id="OTP" maxlength="6">
+------------------------------------------------------------
+Element 99:
+  page_name:      zing3
+  tag_name:       label
+  text:           OTP
+  id:             
+  class:          formTextField-label multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'formTextField-label multilingual_h', 'for': 'sample2', 'data-languagetext': 'otp'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <label class="formTextField-label multilingual_h" for="sample2" data-languagetext="otp">OTP</label>
+------------------------------------------------------------
+Element 100:
+  page_name:      zing3
+  tag_name:       div
+  text:           Submit
+                                Resend OTP
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'style': 'padding: 11px 0px 0px 30px;'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div style="padding: 11px 0px 0px 30px;">
+                                <button type="button" class="btn btn-default m
+------------------------------------------------------------
+Element 101:
+  page_name:      zing3
+  tag_name:       button
+  text:           Submit
+  id:             VerifyOTP
+  class:          btn btn-default multilingual_h
+  value:          
+  placeholder:    
+  type:           button
+  attributes:     {'type': 'button', 'class': 'btn btn-default multilingual_h', 'id': 'VerifyOTP', 'data-languagetext': 'submit'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     Submit
+  HTML:           <button type="button" class="btn btn-default multilingual_h" id="VerifyOTP" data-languagetext="submit">Submit</button>
+------------------------------------------------------------
+Element 102:
+  page_name:      zing3
+  tag_name:       button
+  text:           Resend OTP
+  id:             ResendOTP
+  class:          btn btn-default multilingual_h
+  value:          
+  placeholder:    
+  type:           button
+  attributes:     {'type': 'button', 'class': 'btn btn-default multilingual_h', 'id': 'ResendOTP', 'data-languagetext': 'resed otp'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     Resend OTP
+  HTML:           <button type="button" class="btn btn-default multilingual_h" id="ResendOTP" data-languagetext="resed otp">Resend OTP</bu
+------------------------------------------------------------
+Element 103:
+  page_name:      zing3
+  tag_name:       div
+  text:           Enter OTP sent on your registered mobile number.
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'style': 'font-size: 13px'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div style="font-size: 13px">
+                            Enter OTP sent on your registered mobile number.
+             
+------------------------------------------------------------
+Element 104:
+  page_name:      zing3
+  tag_name:       div
+  text:           Late Coming Reason
+                ×
+            
+            
+                
+                *  Reason is required
+                Submit
+  id:             lateComingModal
+  class:          LCmodal
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'lateComingModal', 'class': 'LCmodal', 'style': 'display:none', 'role': 'dialog'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div id="lateComingModal" class="LCmodal" style="display:none" role="dialog">
+
+        <div class="LCmodal-content">
+   
+------------------------------------------------------------
+Element 105:
+  page_name:      zing3
+  tag_name:       div
+  text:           Late Coming Reason
+                ×
+            
+            
+                
+                *  Reason is required
+                Submit
+  id:             
+  class:          LCmodal-content
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'LCmodal-content'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="LCmodal-content">
+            <div class="LCmodal-header">
+                <label for="reason" class="multil
+------------------------------------------------------------
+Element 106:
+  page_name:      zing3
+  tag_name:       div
+  text:           Late Coming Reason
+                ×
+  id:             
+  class:          LCmodal-header
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'LCmodal-header'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="LCmodal-header">
+                <label for="reason" class="multilingual_h" data-languagetext="late coming r
+------------------------------------------------------------
+Element 107:
+  page_name:      zing3
+  tag_name:       label
+  text:           Late Coming Reason
+  id:             
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'for': 'reason', 'class': 'multilingual_h', 'data-languagetext': 'late coming reason'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <label for="reason" class="multilingual_h" data-languagetext="late coming reason">Late Coming Reason</label>
+------------------------------------------------------------
+Element 108:
+  page_name:      zing3
+  tag_name:       span
+  text:           ×
+  id:             
+  class:          LCclose multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'LCclose multilingual_h', 'data-languagetext': '×'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <span class="LCclose multilingual_h" data-languagetext="×">×</span>
+------------------------------------------------------------
+Element 109:
+  page_name:      zing3
+  tag_name:       div
+  text:           *  Reason is required
+                Submit
+  id:             
+  class:          LCmodal-body
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'LCmodal-body', 'style': 'min-height:130px;'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <div class="LCmodal-body" style="min-height:130px;">
+                <textarea type="text" id="LCreason" rows="4" style=
+------------------------------------------------------------
+Element 110:
+  page_name:      zing3
+  tag_name:       textarea
+  text:           
+  id:             LCreason
+  class:          
+  value:          
+  placeholder:    
+  type:           textarea
+  attributes:     {'type': 'text', 'id': 'LCreason', 'rows': '4', 'style': 'background:transparent;'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <textarea type="text" id="LCreason" rows="4" style="background:transparent;"></textarea>
+------------------------------------------------------------
+Element 111:
+  page_name:      zing3
+  tag_name:       span
+  text:           *  Reason is required
+  id:             LCreasonError
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'id': 'LCreasonError', 'style': 'color: red; display: none; font-size:small;', 'class': 'multilingual_h', 'data-languagetext': '*  reason is required'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <span id="LCreasonError" style="color: red; display: none; font-size:small;" class="multilingual_h" data-languagetext="*
+------------------------------------------------------------
+Element 112:
+  page_name:      zing3
+  tag_name:       button
+  text:           Submit
+  id:             submitLCReason
+  class:          multilingual_h
+  value:          
+  placeholder:    
+  type:           submit
+  attributes:     {'id': 'submitLCReason', 'class': 'multilingual_h', 'data-languagetext': 'submit'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     Submit
+  HTML:           <button id="submitLCReason" class="multilingual_h" data-languagetext="submit">Submit</button>
+------------------------------------------------------------
+Element 113:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': '../../JQuery/Authentication/Login/LoginBundle.js?v=6'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="../../JQuery/Authentication/Login/LoginBundle.js?v=6"></script>
+------------------------------------------------------------
+Element 114:
+  page_name:      zing3
+  tag_name:       script
+  text:           var HashKey = '34bc87df4aa2cc278f88630bd6ffc4d5';
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+        var HashKey = '34bc87df4aa2cc278f88630bd6ffc4d5';
+    </script>
+------------------------------------------------------------
+Element 115:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': '../../JQuery/forge/forge.all.min.js'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="../../JQuery/forge/forge.all.min.js"></script>
+------------------------------------------------------------
+Element 116:
+  page_name:      zing3
+  tag_name:       script
+  text:           var isCustomCaptcha = 0;
+        var generateval = '6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl';
+        if (isCustomCaptcha == undefined || isCustomCaptcha == null) {
+            isCustomCaptcha = 0;
+
+         }
+         if (isCustomCaptcha == 1) {
+             $('#dvCustom').show();
+             $('#dvgoogle').hide();
+             grecaptcha = undefined;
+             console.log("google is blocked !!!!");
+         } else {
+             document.write("<script src='https://www.google.com/recaptcha/api.js?render=" + '6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl' + "'> <\/script>");
+         }
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script>
+        var isCustomCaptcha = 0;
+        var generateval = '6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl';
+        
+------------------------------------------------------------
+Element 117:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': 'https://www.google.com/recaptcha/api.js?render=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="https://www.google.com/recaptcha/api.js?render=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl"> </script>
+------------------------------------------------------------
+Element 118:
+  page_name:      zing3
+  tag_name:       script
+  text:           document.write("<script src='../../JQuery/Authentication/Login/Login.js?v=218' id='LoginScript'> <\/script>");
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script>document.write("<script src='../../JQuery/Authentication/Login/Login.js?v=218' id='LoginScript'> <\/script>"); <
+------------------------------------------------------------
+Element 119:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             LoginScript
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': '../../JQuery/Authentication/Login/Login.js?v=218', 'id': 'LoginScript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="../../JQuery/Authentication/Login/Login.js?v=218" id="LoginScript"> </script>
+------------------------------------------------------------
+Element 120:
+  page_name:      zing3
+  tag_name:       script
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'src': '../../JQuery/Multilingual/Common.js?v=6.1'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script src="../../JQuery/Multilingual/Common.js?v=6.1"></script>
+------------------------------------------------------------
+Element 121:
+  page_name:      zing3
+  tag_name:       script
+  text:           var onloadCallback = function () {
+             if (isCustomCaptcha == 0) {
+                 loadcap('6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl');
+             }
+         };
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+         var onloadCallback = function () {
+             if (isCustomCaptcha == 0) {
+   
+------------------------------------------------------------
+Element 122:
+  page_name:      zing3
+  tag_name:       script
+  text:           var Subsallowed = 'encqa|nonencqa|enc1000|test20';
+        jQuery(document).ready(function ($) {
+            if (document.domain.split('.').pop() == "au") {
+                $('#dvEmailId').html("support@zinghr.com.au");
+                $('.footerCopyright').html("ZingHR is brought to you by Cnergyis Australia Pvt. Ltd. (www.cnergyis.com)® Copyright © 2021");
+            }
+            if (document.domain == "localhost" || document.domain == "portal.zinghr.ae" || document.domain == "dev.zinghr.com" || document.domain == "preprod.zinghr.com" || document.domain == "qa.zinghr.com") {
+                var sel = getCookie("language");
+                $('select').find('option[value=' + sel + ']').attr('selected', 'selected');
+                $('#drpLanguageList').css('display', 'block');
+            }
+            translateOptions();
+            GetSetLanguage();
+            setTimeout(function () { CheckCpt(); }, 500);
+            setTimeout(function () { $("#btnReCap").click(); }, 500);
+        });
+        function CheckCpt() {
+            if (typeof (grecaptcha) == "undefined" || typeof (grecaptcha.render) == "undefined") {
+                $('#dvCustom').show();
+                $('#dvgoogle').hide();
+                console.log("google is blocked !!!!");
+            }
+        }
+
+        jQuery('.box .tools .collapse, .box .tools .expand').click(function () {
+            var el = jQuery(this).parents(".box").children(".box-body");
+            if (jQuery(this).hasClass("collapse")) {
+                jQuery(this).removeClass("collapse").addClass("expand");
+                var i = jQuery(this).children(".chatArrUpImg");
+                i.removeClass("chatArrUpImg").addClass("chatArrDownImg");
+                el.slideUp(500);
+            } else {
+                $("#botIframe").attr("src", "https://webchat.botframework.com/embed/zinghr?s=JuoC5SCriW4.cwA.1ck.lGEempJdj-o0-iabxsBMnNb8yImtNbJLmGj49P0LXuM");
+                jQuery(this).removeClass("expand").addClass("collapse");
+                var i = jQuery(this).children(".chatArrDownImg");
+                i.removeClass("chatArrDownImg").addClass("chatArrUpImg");
+                el.slideDown(500);
+            }
+        });
+
+        $("#btnReCap").click(function () {
+            $('#miniBrowser').attr('src', 'Captcha.aspx');
+            return false;
+        });
+
+        $(".showpass").click(function () {
+            $(this).toggleClass("hide-pass");
+            var input = $('#txtPassword');
+            if (input.attr("type") == "password") {
+                input.attr("type", "text");
+            } else {
+                input.attr("type", "password");
+            }
+        });
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           text/javascript
+  attributes:     {'type': 'text/javascript'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <script type="text/javascript">
+        var Subsallowed = 'encqa|nonencqa|enc1000|test20';
+        jQuery(document).read
+------------------------------------------------------------
+Element 123:
+  page_name:      zing3
+  tag_name:       div
+  text:           Select Page:
+                            zing2zing3
+                            Enrich
+                            Close
+                            Close Browser
+                            ⏳ Enrichment in progress…
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div>
+                        <div id="ocrModal" style="position: fixed; top: 40%; left: 50%; transform: translate(-50%,
+------------------------------------------------------------
+Element 124:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transitio
+------------------------------------------------------------
+Element 125:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          grecaptcha-badge
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'grecaptcha-badge', 'data-style': 'bottomright', 'style': 'width: 256px; height: 60px; display: block; transition: right 0.3s; position: fixed; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; display: block; transition: ri
+------------------------------------------------------------
+Element 126:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          grecaptcha-logo
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'grecaptcha-logo'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-92dozrup1t9" 
+------------------------------------------------------------
+Element 127:
+  page_name:      zing3
+  tag_name:       iframe
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'title': 'reCAPTCHA', 'width': '256', 'height': '60', 'role': 'presentation', 'name': 'a-92dozrup1t9', 'frameborder': '0', 'scrolling': 'no', 'sandbox': 'allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation', 'src': 'https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl&co=aHR0cHM6Ly9wb3J0YWwuemluZ2hyLmNvbTo0NDM.&hl=en&v=79clEdOi5xQbrrpL2L8kGmK3&size=invisible&anchor-ms=20000&execute-ms=30000&cb=xldwbq14yjse'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     reCAPTCHA
+  HTML:           <iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-92dozrup1t9" frameborder="0" scrolling="no
+------------------------------------------------------------
+Element 128:
+  page_name:      zing3
+  tag_name:       div
+  text:           
+  id:             
+  class:          grecaptcha-error
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'class': 'grecaptcha-error'}
+  enable?         True
+  visible?        True
+  editable?       False
+  label_text:     
+  HTML:           <div class="grecaptcha-error"></div>
+------------------------------------------------------------
+Element 129:
+  page_name:      zing3
+  tag_name:       textarea
+  text:           
+  id:             g-recaptcha-response-100000
+  class:          g-recaptcha-response
+  value:          
+  placeholder:    
+  type:           textarea
+  attributes:     {'id': 'g-recaptcha-response-100000', 'name': 'g-recaptcha-response', 'class': 'g-recaptcha-response', 'style': 'width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;'}
+  enable?         True
+  visible?        False
+  editable?       True
+  label_text:     
+  HTML:           <textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px;
+------------------------------------------------------------
+Element 130:
+  page_name:      zing3
+  tag_name:       iframe
+  text:           
+  id:             
+  class:          
+  value:          
+  placeholder:    
+  type:           
+  attributes:     {'style': 'display: none;'}
+  enable?         True
+  visible?        False
+  editable?       False
+  label_text:     
+  HTML:           <iframe style="display: none;"></iframe>
+------------------------------------------------------------

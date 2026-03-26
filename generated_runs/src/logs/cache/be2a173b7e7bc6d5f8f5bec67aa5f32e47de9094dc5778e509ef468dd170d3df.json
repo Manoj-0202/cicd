@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "story": "Given I navigate to \"https://zingnext.zinghr.com/portal\"\nAnd I enter \"testhouse\" in the company code field\nAnd I enter \"THI25021303\" in \"Employee Code\"\nAnd I enter \"Nagachetan1819!\" in \"Password\"\nAnd I click on \"Login\" button\nAnd I click on the profile icon\nAnd I click on \"My Profile\" button\nAnd I click on \"View Full Profile\" button",
+    "test_type": "ui",
+    "site_url": "https://zingnext.zinghr.com/portal",
+    "model": "gpt-4o",
+    "method_map_hash": "78476b69e0a4efdf71a89ba60242c4c76874404273511d8358133c184bb34811",
+    "prompt_hash": "2aaff6c6219c43806d04af48d8c6dbc68bb6921245a4fb55aa5ea657e2024352"
+  },
+  "code": "def test_positive_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    page.zing3.enter_company_code(\"testhouse\")\n    page.zing3.enter_employee_code(\"THI25021303\")\n    page.zing3.enter_password(\"Nagachetan1819!\")\n    page.zing3.click_login()\n    page.zing3.click_profile_icon()\n    click_button(page, \"My Profile\")\n    click_button(page, \"View Full Profile\")\n\ndef test_negative_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    page.zing3.enter_company_code(\"wrongcompany\")\n    page.zing3.enter_employee_code(\"WRONGCODE\")\n    page.zing3.enter_password(\"WrongPassword!\")\n    page.zing3.click_login()\n    # Assuming the page should not navigate away or show an error message\n\ndef test_edge_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    page.zing3.enter_company_code(\"testhouse\")\n    page.zing3.enter_employee_code(\"THI25021303\")\n    page.zing3.enter_password(\"Nagachetan1819!\")\n    page.zing3.click_login()\n    page.zing3.click_profile_icon()\n    click_button(page, \"My Profile\")\n    click_button(page, \"View Full Profile\")\n    # Assuming the edge case is to check if the profile loads correctly with large data\n    expect(page.get_by_text(\"Profile Details\", exact=True).first).to_be_visible()"
+}

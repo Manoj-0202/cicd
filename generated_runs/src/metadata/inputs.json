@@ -1,6 +1,6 @@
 {
   "jira_key": null,
-  "user_story": "Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login\nAnd I enter \"Hony\" in \"User Id\" field\nAnd I enter \"Vaish@1234\" in \"Password\" field\nAnd I capture Captcha and I enter in \"Captcha\" field\nAnd I click on \"Sign In\" button",
+  "user_story": "Given I navigate to \"https://zingnext.zinghr.com/portal\"\nAnd I enter \"testhouse\" in the company code field\nAnd I enter \"THI25021303\" in \"Employee Code\"\nAnd I enter \"Nagachetan1819!\" in \"Password\"\nAnd I click on \"Login\" button\nAnd I click on the profile icon\nAnd I click on \"My Profile\" button\nAnd I click on \"View Full Profile\" button",
   "acceptance_criteria": [],
-  "site_url": "https://pilot.surepay.ndml.in/merchant-online/#/login"
+  "site_url": "https://zingnext.zinghr.com/portal"
 }

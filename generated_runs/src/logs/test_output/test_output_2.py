@@ -1,24 +1,29 @@
 def test_positive_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.mcs.enter_user_id("Hony")
-    page.mcs.enter_password("Vaish@1234")
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
+    page.goto("https://zingnext.zinghr.com/portal")
+    page.zing3.enter_company_code("testhouse")
+    page.zing3.enter_employee_code("THI25021303")
+    page.zing3.enter_password("Nagachetan1819!")
+    page.zing3.click_login()
+    page.zing3.click_profile_icon()
+    click_button(page, "My Profile")
+    click_button(page, "View Full Profile")
 
 def test_negative_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.mcs.enter_user_id("InvalidUser")
-    page.mcs.enter_password("WrongPassword")
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
-    # Assuming the page should not navigate away on failure
+    page.goto("https://zingnext.zinghr.com/portal")
+    page.zing3.enter_company_code("wrongcompany")
+    page.zing3.enter_employee_code("WRONGCODE")
+    page.zing3.enter_password("WrongPassword!")
+    page.zing3.click_login()
+    # Assuming the page should not navigate away or show an error message
 
 def test_edge_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    enter_user_id(page, "Hony1234567890")  # Edge case: long user ID
-    enter_password(page, "Vaish@1234!")    # Edge case: special character in password
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
+    page.goto("https://zingnext.zinghr.com/portal")
+    page.zing3.enter_company_code("testhouse")
+    page.zing3.enter_employee_code("THI25021303")
+    page.zing3.enter_password("Nagachetan1819!")
+    page.zing3.click_login()
+    page.zing3.click_profile_icon()
+    click_button(page, "My Profile")
+    click_button(page, "View Full Profile")
+    # Assuming the edge case is to check if the profile loads correctly with large data
+    expect(page.get_by_text("Profile Details", exact=True).first).to_be_visible()

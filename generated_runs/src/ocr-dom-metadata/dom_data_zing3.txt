@@ -1,0 +1,5409 @@
+[{'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'user-loginPage bg'},
+  'class': 'user-loginPage bg',
+  'css_selector': 'div.user-loginpage',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 720,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="user-loginPage bg">\n'
+                '        <div id="ProgressBarParent">\n'
+                '        </div>\n'
+                '        <div class="heightfull bs-re',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'For support email us at support@zinghr.com\n'
+          '            \n'
+          '                English\n'
+          '                Hindi\n'
+          '                Bangla\n'
+          '                Sinhala\n'
+          '                Arabic\n'
+          '            \n'
+          '\n'
+          '\n'
+          '            \n'
+          '                \n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                            \n'
+          '                            \n'
+          '                            \n'
+          '                                \n'
+          '                                    Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?\n'
+          '                                \n'
+          '\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            \n'
+          '                        \n'
+          '                    \n'
+          '                \n'
+          '            \n'
+          '            \n'
+          '            \n'
+          '\n'
+          '            \n'
+          '            \n'
+          '                \n'
+          '                    \n'
+          '                        Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 1280,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'ProgressBarParent'},
+  'class': '',
+  'css_selector': '#ProgressBarParent',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'ProgressBarParent',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="ProgressBarParent">\n        </div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 1280,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'heightfull bs-reset'},
+  'class': 'heightfull bs-reset',
+  'css_selector': 'div.heightfull',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 720,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="heightfull bs-reset">\n'
+                '            <div class="footerSupport">For support email us '
+                'at <a href="mailto:support',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'For support email us at support@zinghr.com\n'
+          '            \n'
+          '                English\n'
+          '                Hindi\n'
+          '                Bangla\n'
+          '                Sinhala\n'
+          '                Arabic\n'
+          '            \n'
+          '\n'
+          '\n'
+          '            \n'
+          '                \n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                            \n'
+          '                            \n'
+          '                            \n'
+          '                                \n'
+          '                                    Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?\n'
+          '                                \n'
+          '\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            \n'
+          '                        \n'
+          '                    \n'
+          '                \n'
+          '            \n'
+          '            \n'
+          '            \n'
+          '\n'
+          '            \n'
+          '            \n'
+          '                \n'
+          '                    \n'
+          '                        Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 1280,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'footerSupport'},
+  'class': 'footerSupport',
+  'css_selector': 'div.footersupport',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 15.199999809265137,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="footerSupport">For support email us at <a '
+                'href="mailto:support@zinghr.com">support@zinghr.com</a></div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'For support email us at support@zinghr.com',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 255.9875030517578,
+  'x': 20,
+  'y': 694.7999877929688},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'href': 'mailto:support@zinghr.com'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': '',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a href="mailto:support@zinghr.com">support@zinghr.com</a>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': 'support@zinghr.com',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 119.42500305175781,
+  'x': 156.5625,
+  'y': 694.7999877929688},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'language-select',
+                 'id': 'drpLanguageList',
+                 'style': 'display: none;'},
+  'class': 'language-select',
+  'css_selector': '#drpLanguageList',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'drpLanguageList',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<select id="drpLanguageList" class="language-select" '
+                'style="display: none;">\n'
+                '                <option value="English" cla',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'select',
+  'text': 'English\n'
+          '                Hindi\n'
+          '                Bangla\n'
+          '                Sinhala\n'
+          '                Arabic',
+  'title_text': '',
+  'type': 'select-one',
+  'value': 'English',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'english',
+                 'value': 'English'},
+  'class': 'multilingual_h',
+  'css_selector': 'option.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<option value="English" class="multilingual_h" '
+                'data-languagetext="english">English</option>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'option',
+  'text': 'English',
+  'title_text': '',
+  'type': '',
+  'value': 'English',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'hindi',
+                 'value': 'Hindi'},
+  'class': 'multilingual_h',
+  'css_selector': 'option.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<option value="Hindi" class="multilingual_h" '
+                'data-languagetext="hindi">Hindi</option>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'option',
+  'text': 'Hindi',
+  'title_text': '',
+  'type': '',
+  'value': 'Hindi',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'bangla',
+                 'value': 'Bangla'},
+  'class': 'multilingual_h',
+  'css_selector': 'option.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<option value="Bangla" class="multilingual_h" '
+                'data-languagetext="bangla">Bangla</option>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'option',
+  'text': 'Bangla',
+  'title_text': '',
+  'type': '',
+  'value': 'Bangla',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'sinhala',
+                 'value': 'Sinhala'},
+  'class': 'multilingual_h',
+  'css_selector': 'option.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<option value="Sinhala" class="multilingual_h" '
+                'data-languagetext="sinhala">Sinhala</option>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'option',
+  'text': 'Sinhala',
+  'title_text': '',
+  'type': '',
+  'value': 'Sinhala',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'arabic',
+                 'value': 'Arabic'},
+  'class': 'multilingual_h',
+  'css_selector': 'option.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<option value="Arabic" class="multilingual_h" '
+                'data-languagetext="arabic">Arabic</option>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'option',
+  'text': 'Arabic',
+  'title_text': '',
+  'type': '',
+  'value': 'Arabic',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right '
+                          'login-container whitebg bs-reset',
+                 'id': 'login-box'},
+  'class': 'col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right login-container '
+           'whitebg bs-reset',
+  'css_selector': '#login-box',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 720,
+  'id': 'login-box',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="col-md-4 col-sm-5 col-xs-12 col-lg-4 pull-right '
+                'login-container whitebg bs-reset" id="login-box">\n'
+                '          ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 426.6625061035156,
+  'x': 853.3375244140625,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'login-content'},
+  'class': 'login-content',
+  'css_selector': 'div.login-content',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 570,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="login-content">\n'
+                '                    <div class="loginPanelHeader">\n'
+                '                        <div class="form-',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 75},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'loginPanelHeader'},
+  'class': 'loginPanelHeader',
+  'css_selector': 'div.loginpanelheader',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 570,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="loginPanelHeader">\n'
+                '                        <div class="form-container">\n'
+                '                            <div cla',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 75},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'form-container'},
+  'class': 'form-container',
+  'css_selector': 'div.form-container',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 450.45001220703125,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="form-container">\n'
+                '                            <div class="text-center">\n'
+                '                                <span',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 75},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'text-center'},
+  'class': 'text-center',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 83.20000457763672,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="text-center">\n'
+                '                                <span class="zingHRLogo '
+                'multilingual_h" data-languagetext=""><',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 80},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'zingHRLogo multilingual_h', 'data-languagetext': ''},
+  'class': 'zingHRLogo multilingual_h',
+  'css_selector': 'span.zinghrlogo',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 80,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span class="zingHRLogo multilingual_h" '
+                'data-languagetext=""></span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 205.8000030517578,
+  'x': 963.7625122070312,
+  'y': 80},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'login-section text-center clearfix CredentialsDiv'},
+  'class': 'login-section text-center clearfix CredentialsDiv',
+  'css_selector': 'div.login-section',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 342.25,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="login-section text-center clearfix '
+                'CredentialsDiv">\n'
+                '                                <div class="mb15">\n'
+                '     ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Company Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    Employee Code\n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Password\n'
+          '                                \n'
+          '                                \n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>\n'
+          '\n'
+          '\n'
+          '                                \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                                Remember Me\n'
+          '                                            \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                    \n'
+          '                                \n'
+          '                                \n'
+          '                                \n'
+          '                                    \n'
+          '                                    \n'
+          '                                    Login\n'
+          '                                \n'
+          '\n'
+          '                                \n'
+          '                                    Punch In\n'
+          '                                \n'
+          '                                \n'
+          '                                    Punch Out\n'
+          '                                \n'
+          '                                \n'
+          '                                    Unlock Account\n'
+          '                                \n'
+          '                                \n'
+          '                                    Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 178.1999969482422},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'mb15'},
+  'class': 'mb15',
+  'css_selector': 'div.mb15',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 18.399999618530273,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="mb15">\n'
+                '                                    <label class="login-text '
+                'multilingual_h" data-languagetext="login',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 188.1999969482422},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'login-text multilingual_h',
+                 'data-languagetext': 'login'},
+  'class': 'login-text multilingual_h',
+  'css_selector': 'label.login-text',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 17.600000381469727,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="login-text multilingual_h" '
+                'data-languagetext="login">Login</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Login',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 43.54999923706055,
+  'x': 1044.8875732421875,
+  'y': 188.1999969482422},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField formTextField-floating-label '
+                          'is-upgraded'},
+  'class': 'formTextField formTextField-floating-label is-upgraded',
+  'css_selector': 'div.formtextfield',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 39,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="formTextField formTextField-floating-label '
+                'is-upgraded">\n'
+                '                                    <input class="f',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Company Code',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 221.60000610351562},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'autocomplete': 'off',
+                 'class': 'formTextField-input required',
+                 'id': 'txtCompanyCode',
+                 'maxlength': '30',
+                 'tabindex': '1'},
+  'class': 'formTextField-input required',
+  'css_selector': '#txtCompanyCode',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 29,
+  'id': 'txtCompanyCode',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input class="formTextField-input required" '
+                'id="txtCompanyCode" tabindex="1" maxlength="30" '
+                'autocomplete="off">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'text',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 226.60000610351562},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-label multilingual_h',
+                 'data-languagetext': 'company code',
+                 'for': 'sample2'},
+  'class': 'formTextField-label multilingual_h',
+  'css_selector': 'label.formtextfield-label',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 29,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="formTextField-label multilingual_h" '
+                'for="sample2" data-languagetext="company code">Company '
+                'Code</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Company Code',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 231.60000610351562},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField formTextField-floating-label '
+                          'is-upgraded'},
+  'class': 'formTextField formTextField-floating-label is-upgraded',
+  'css_selector': 'div.formtextfield',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 39,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="formTextField formTextField-floating-label '
+                'is-upgraded">\n'
+                '                                    <input class="f',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Employee Code',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 260.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'autocomplete': 'off',
+                 'class': 'formTextField-input required',
+                 'id': 'txtEmpCode',
+                 'maxlength': '15',
+                 'tabindex': '2'},
+  'class': 'formTextField-input required',
+  'css_selector': '#txtEmpCode',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 29,
+  'id': 'txtEmpCode',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input class="formTextField-input required" id="txtEmpCode" '
+                'tabindex="2" maxlength="15" autocomplete="off">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'text',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 265.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-label multilingual_h',
+                 'data-languagetext': 'employee code',
+                 'for': 'sample2'},
+  'class': 'formTextField-label multilingual_h',
+  'css_selector': 'label.formtextfield-label',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 29,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="formTextField-label multilingual_h" '
+                'for="sample2" data-languagetext="employee code">Employee '
+                'Code</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Employee Code',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 270.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField formTextField-floating-label '
+                          'is-upgraded'},
+  'class': 'formTextField formTextField-floating-label is-upgraded',
+  'css_selector': 'div.formtextfield',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 39,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="formTextField formTextField-floating-label '
+                'is-upgraded">\n'
+                '                                    <input class="f',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Password',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 299.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'autocomplete': 'off',
+                 'class': 'formTextField-input required',
+                 'id': 'txtPassword',
+                 'maxlength': '24',
+                 'tabindex': '3',
+                 'type': 'password'},
+  'class': 'formTextField-input required',
+  'css_selector': '#txtPassword',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 29,
+  'id': 'txtPassword',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input class="formTextField-input required" type="password" '
+                'id="txtPassword" tabindex="3" maxlength="24" autocomplete="o',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'password',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 304.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'showpass multilingual_h',
+                 'data-languagetext': '',
+                 'toggle': '#password-field'},
+  'class': 'showpass multilingual_h',
+  'css_selector': 'span.showpass',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 18,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span toggle="#password-field" class="showpass '
+                'multilingual_h" data-languagetext=""></span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 18,
+  'x': 1198.1624755859375,
+  'y': 310.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-label multilingual_h',
+                 'data-languagetext': 'password',
+                 'for': 'sample2'},
+  'class': 'formTextField-label multilingual_h',
+  'css_selector': 'label.formtextfield-label',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 29,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="formTextField-label multilingual_h" '
+                'for="sample2" data-languagetext="password">Password</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Password',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 309.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'action': './login.aspx',
+                 'id': 'form1',
+                 'method': 'post',
+                 'onsubmit': 'javascript:return WebForm_OnSubmit();'},
+  'class': '',
+  'css_selector': '#form1',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 10,
+  'id': 'form1',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<form method="post" action="./login.aspx" '
+                'onsubmit="javascript:return WebForm_OnSubmit();" id="form1">\n'
+                '<div class="aspNe',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'form',
+  'text': '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '\t\n'
+          '\t\n'
+          '\t\n'
+          '\n'
+          '                                    \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        \n'
+          '                                        Captcha validation is '
+          'required.\n'
+          '                                    \n'
+          '                                    \n'
+          '                                        \n'
+          '                                            \n'
+          '                                                \n'
+          '                                            \n'
+          '                                            \n'
+          '                                            \n'
+          '                                                \n'
+          '                                        \n'
+          '\n'
+          '\n'
+          '                                    \n'
+          '                                \n'
+          '\n'
+          '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>\n'
+          '\n'
+          '\n'
+          '\n'
+          '\n'
+          '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 338.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'aspNetHidden'},
+  'class': 'aspNetHidden',
+  'css_selector': 'div.aspnethidden',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="aspNetHidden">\n'
+                '<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" '
+                'value="JPdaPZ20sTEmbPfnMFIkPPZvp8wkq',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 338.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': '__VIEWSTATE',
+                 'name': '__VIEWSTATE',
+                 'type': 'hidden',
+                 'value': 'JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyHrH2ulQOYXrBG6kF7JakVlank1sgziMPZoTUT6lukN4dlSA8GX/o='},
+  'class': '',
+  'css_selector': '#__VIEWSTATE',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': '__VIEWSTATE',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" '
+                'value="JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyH',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': 'JPdaPZ20sTEmbPfnMFIkPPZvp8wkqyBZUJpcy8A6H7ftiefjzkUT4PyHrH2ulQOYXrBG6kF7JakVlank1sgziMPZoTUT6lukN4dlSA8GX/o=',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'async': '',
+                 'charset': 'utf-8',
+                 'crossorigin': 'anonymous',
+                 'integrity': 'sha384-8ttzcqn1x3spzHELLkLBHjQJV6/TydNHFuVP0+hKYrIsPW/qumOm8LQWdez/Qzbi',
+                 'src': 'https://www.gstatic.com/recaptcha/releases/79clEdOi5xQbrrpL2L8kGmK3/recaptcha__en.js',
+                 'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript" async="" charset="utf-8" '
+                'src="https://www.gstatic.com/recaptcha/releases/79clEdOi5xQbrrpL',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': '/2015/WebResource.axd?d=L8EutVy-26iGKWzzLyelzqPIDNBmWeXHUEk4UnmECq62IgFd2_t3dfUpXUwNMb987LYDDI6gwrDi4t4DGJV8ljakV1cZsmxDbCQGcFpNMwA1&t=638901969720898773',
+                 'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script '
+                'src="/2015/WebResource.axd?d=L8EutVy-26iGKWzzLyelzqPIDNBmWeXHUEk4UnmECq62IgFd2_t3dfUpXUwNMb987LYDDI6gwrDi4t4DGJV',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                '//<![CDATA[\n'
+                'function WebForm_OnSubmit() {\n'
+                'if (typeof(ValidatorOnSubmit) == "function" &&',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '//<![CDATA[\n'
+          'function WebForm_OnSubmit() {\n'
+          'if (typeof(ValidatorOnSubmit) == "function" && ValidatorOnSubmit() '
+          '== false) return false;\n'
+          'return true;\n'
+          '}\n'
+          '//]]>',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'aspNetHidden'},
+  'class': 'aspNetHidden',
+  'css_selector': 'div.aspnethidden',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="aspNetHidden">\n'
+                '\n'
+                '\t<input type="hidden" name="__VIEWSTATEGENERATOR" '
+                'id="__VIEWSTATEGENERATOR" value="11E3B93E"',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 338.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': '__VIEWSTATEGENERATOR',
+                 'name': '__VIEWSTATEGENERATOR',
+                 'type': 'hidden',
+                 'value': '11E3B93E'},
+  'class': '',
+  'css_selector': '#__VIEWSTATEGENERATOR',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': '__VIEWSTATEGENERATOR',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" name="__VIEWSTATEGENERATOR" '
+                'id="__VIEWSTATEGENERATOR" value="11E3B93E">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': '11E3B93E',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': '__VIEWSTATEENCRYPTED',
+                 'name': '__VIEWSTATEENCRYPTED',
+                 'type': 'hidden',
+                 'value': ''},
+  'class': '',
+  'css_selector': '#__VIEWSTATEENCRYPTED',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': '__VIEWSTATEENCRYPTED',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" name="__VIEWSTATEENCRYPTED" '
+                'id="__VIEWSTATEENCRYPTED" value="">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': '__EVENTVALIDATION',
+                 'name': '__EVENTVALIDATION',
+                 'type': 'hidden',
+                 'value': 'XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTremUMn2H/spHhcF6l+6ReQ3iuDO3qa2wgKItJuszyBwaXEldW1HiUbk8SDmk82vwJBIwHf2eu/5WfU8pKF/MJRRyuJyP1d8rgyCK6fy4Ptbg=='},
+  'class': '',
+  'css_selector': '#__EVENTVALIDATION',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': '__EVENTVALIDATION',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" name="__EVENTVALIDATION" '
+                'id="__EVENTVALIDATION" '
+                'value="XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTre',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': 'XiSlz5VqDqZb+LfYC4XGVShdt5MbmL+hhMkvSUKRlTremUMn2H/spHhcF6l+6ReQ3iuDO3qa2wgKItJuszyBwaXEldW1HiUbk8SDmk82vwJBIwHf2eu/5WfU8pKF/MJRRyuJyP1d8rgyCK6fy4Ptbg==',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'dvgoogle'},
+  'class': '',
+  'css_selector': '#dvgoogle',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 10,
+  'id': 'dvgoogle',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="dvgoogle">\n'
+                '                                        <div id="dvCaptcha" '
+                'class="pt10">\n'
+                '                          ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Captcha validation is required.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 338.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'pt10', 'id': 'dvCaptcha'},
+  'class': 'pt10',
+  'css_selector': '#dvCaptcha',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 10,
+  'id': 'dvCaptcha',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="dvCaptcha" class="pt10">\n'
+                '                                        </div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 338.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'txtCaptcha',
+                 'name': 'txtCaptcha',
+                 'style': 'display: none',
+                 'type': 'text'},
+  'class': '',
+  'css_selector': '#txtCaptcha',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'txtCaptcha',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input name="txtCaptcha" type="text" id="txtCaptcha" '
+                'style="display: none">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'text',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'captcha validation is required.',
+                 'id': 'rfvCaptcha',
+                 'style': 'color:Red;display:none;'},
+  'class': 'multilingual_h',
+  'css_selector': '#rfvCaptcha',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'rfvCaptcha',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span id="rfvCaptcha" style="color:Red;display:none;" '
+                'class="multilingual_h" data-languagetext="captcha validation '
+                'is re',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': 'Captcha validation is required.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'dvCustom', 'style': 'display: none;'},
+  'class': '',
+  'css_selector': '#dvCustom',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'dvCustom',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="dvCustom" style="display: none;">\n'
+                '                                        <div '
+                'class="clearfix">\n'
+                '              ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'clearfix'},
+  'class': 'clearfix',
+  'css_selector': 'div.clearfix',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="clearfix">\n'
+                '                                            <div '
+                'class="captchaInputField">\n'
+                '                     ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'captchaInputField'},
+  'class': 'captchaInputField',
+  'css_selector': 'div.captchainputfield',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="captchaInputField">\n'
+                '                                                <input '
+                'class="formTextField-input" type=',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-input',
+                 'id': 'txtnumber',
+                 'maxlength': '6',
+                 'tabindex': '4',
+                 'type': 'text'},
+  'class': 'formTextField-input',
+  'css_selector': '#txtnumber',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'txtnumber',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input class="formTextField-input" type="text" id="txtnumber" '
+                'tabindex="4" maxlength="6">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'text',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'frameborder': '0',
+                 'height': '60',
+                 'id': 'miniBrowser',
+                 'scrolling': 'no',
+                 'src': 'Captcha.aspx',
+                 'style': 'float: left;',
+                 'width': '140'},
+  'class': '',
+  'css_selector': '#miniBrowser',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'miniBrowser',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<iframe id="miniBrowser" frameborder="0" scrolling="no" '
+                'height="60" width="140" style="float: left;" '
+                'src="Captcha.aspx">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'iframe',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'aria-hidden': 'true',
+                 'class': 'captchaRefreshBtn',
+                 'id': 'btnReCap'},
+  'class': 'captchaRefreshBtn',
+  'css_selector': '#btnReCap',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'btnReCap',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a class="captchaRefreshBtn" id="btnReCap" '
+                'aria-hidden="true">\n'
+                '                                                <img src=',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': '../../App_Themes/Images/Custom/ZingHR/refresh.png'},
+  'class': '',
+  'css_selector': '#btnReCap',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<img src="../../App_Themes/Images/Custom/ZingHR/refresh.png">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'img',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                '//<![CDATA[\n'
+                'var Page_Validators =  new '
+                'Array(document.getElementById("rfvCaptcha"));\n'
+                '//]',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '//<![CDATA[\n'
+          'var Page_Validators =  new '
+          'Array(document.getElementById("rfvCaptcha"));\n'
+          '//]]>',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                '//<![CDATA[\n'
+                'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+                'document.getEle',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '//<![CDATA[\n'
+          'var rfvCaptcha = document.all ? document.all["rfvCaptcha"] : '
+          'document.getElementById("rfvCaptcha");\n'
+          'rfvCaptcha.controltovalidate = "txtCaptcha";\n'
+          'rfvCaptcha.errormessage = "Captcha validation is required.";\n'
+          'rfvCaptcha.display = "Dynamic";\n'
+          'rfvCaptcha.evaluationfunction = '
+          '"RequiredFieldValidatorEvaluateIsValid";\n'
+          'rfvCaptcha.initialvalue = "";\n'
+          '//]]>',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                '//<![CDATA[\n'
+                '\n'
+                'var Page_ValidationActive = false;\n'
+                'if (typeof(ValidatorOnLoad) == "function',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '//<![CDATA[\n'
+          '\n'
+          'var Page_ValidationActive = false;\n'
+          'if (typeof(ValidatorOnLoad) == "function") {\n'
+          '    ValidatorOnLoad();\n'
+          '}\n'
+          '\n'
+          'function ValidatorOnSubmit() {\n'
+          '    if (Page_ValidationActive) {\n'
+          '        return ValidatorCommonOnSubmit();\n'
+          '    }\n'
+          '    else {\n'
+          '        return true;\n'
+          '    }\n'
+          '}\n'
+          '        //]]>',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 27.125,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div>\n'
+                '                                    <div class="clearfix '
+                'pt10">\n'
+                '                                        <div class',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Remember Me',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 348.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'clearfix pt10'},
+  'class': 'clearfix pt10',
+  'css_selector': 'div.clearfix',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 27.125,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="clearfix pt10">\n'
+                '                                        <div class="col-md-6 '
+                'col-sm-6 col-xs-6 p0">\n'
+                '        ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Remember Me',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 348.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'col-md-6 col-sm-6 col-xs-6 p0'},
+  'class': 'col-md-6 col-sm-6 col-xs-6 p0',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 17.125,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="col-md-6 col-sm-6 col-xs-6 p0">\n'
+                '                                            <label '
+                'class="formCheckbox multi',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Remember Me',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 915.1625366210938,
+  'y': 358.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formCheckbox multilingual_h',
+                 'data-languagetext': 'remember me'},
+  'class': 'formCheckbox multilingual_h',
+  'css_selector': 'label.formcheckbox',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="formCheckbox multilingual_h" '
+                'data-languagetext="remember me">\n'
+                '                                            ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Remember Me',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 102.5875015258789,
+  'x': 939.6124877929688,
+  'y': 358.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'chkRemember', 'tabindex': '4', 'type': 'checkbox'},
+  'class': '',
+  'css_selector': '#chkRemember',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 13,
+  'id': 'chkRemember',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="checkbox" id="chkRemember" tabindex="4">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'checkbox',
+  'value': 'on',
+  'visible': True,
+  'width': 13,
+  'x': 939.6124877929688,
+  'y': 358.7250061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h', 'data-languagetext': 'remember me'},
+  'class': 'multilingual_h',
+  'css_selector': 'span.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span class="multilingual_h" data-languagetext="remember '
+                'me">Remember Me</span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': 'Remember Me',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 85.9749984741211,
+  'x': 956.2250366210938,
+  'y': 358.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'col-md-6 col-sm-6 col-xs-6 p0 text-right'},
+  'class': 'col-md-6 col-sm-6 col-xs-6 p0 text-right',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 1,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="col-md-6 col-sm-6 col-xs-6 p0 text-right">\n'
+                '                                        </div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 1066.6624755859375,
+  'y': 358.6000061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<br>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'br',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 0,
+  'x': 1066.6624755859375,
+  'y': 375.7250061035156},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'text-center clearfix'},
+  'class': 'text-center clearfix',
+  'css_selector': 'div.clearfix',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 32.16250228881836,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="text-center clearfix">\n'
+                '                                    <input type="hidden" '
+                'id="Latitude">\n'
+                '             ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Login',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 390.9250183105469},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'Latitude', 'type': 'hidden'},
+  'class': '',
+  'css_selector': '#Latitude',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'Latitude',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" id="Latitude">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'Longitude', 'type': 'hidden'},
+  'class': '',
+  'css_selector': '#Longitude',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'Longitude',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="hidden" id="Longitude">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'hidden',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'btn loginBtn multilingual_h',
+                 'data-languagetext': 'submit',
+                 'id': 'btnLogin',
+                 'tabindex': '6'},
+  'class': 'btn loginBtn multilingual_h',
+  'css_selector': '#btnLogin',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 32.16250228881836,
+  'id': 'btnLogin',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Login',
+  'outer_html': '<button class="btn loginBtn multilingual_h" id="btnLogin" '
+                'tabindex="6" data-languagetext="submit">Login</button>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Login',
+  'title_text': '',
+  'type': 'submit',
+  'value': '',
+  'visible': True,
+  'width': 303,
+  'x': 915.1625366210938,
+  'y': 390.9250183105469},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'pt10 w50 text-left'},
+  'class': 'pt10 w50 text-left',
+  'css_selector': 'div.pt10',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 42.16250228881836,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="pt10 w50 text-left">\n'
+                '                                    <button class="btn '
+                'PunchBtn PunchButton ml0  multil',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Punch In',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 915.1625366210938,
+  'y': 423.0874938964844},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'btn PunchBtn PunchButton ml0  multilingual_h',
+                 'data-languagetext': 'punch in',
+                 'data-status': 'PUNCHIN',
+                 'tabindex': '6'},
+  'class': 'btn PunchBtn PunchButton ml0  multilingual_h',
+  'css_selector': 'button.btn',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 32.16250228881836,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Punch In',
+  'outer_html': '<button class="btn PunchBtn PunchButton ml0  multilingual_h" '
+                'data-status="PUNCHIN" tabindex="6" data-languagetext="punch',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Punch In',
+  'title_text': '',
+  'type': 'submit',
+  'value': '',
+  'visible': True,
+  'width': 145.4375,
+  'x': 915.1625366210938,
+  'y': 433.0874938964844},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'pt10 w50 text-right'},
+  'class': 'pt10 w50 text-right',
+  'css_selector': 'div.pt10',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 42.16250228881836,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="pt10 w50 text-right">\n'
+                '                                    <button class="btn '
+                'PunchBtn PunchButton  multiling',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Punch Out',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 1066.6624755859375,
+  'y': 423.0874938964844},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'btn PunchBtn PunchButton  multilingual_h',
+                 'data-languagetext': 'punch out',
+                 'data-status': 'PUNCHOUT',
+                 'tabindex': '7'},
+  'class': 'btn PunchBtn PunchButton  multilingual_h',
+  'css_selector': 'button.btn',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 32.16250228881836,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Punch Out',
+  'outer_html': '<button class="btn PunchBtn PunchButton  multilingual_h" '
+                'data-status="PUNCHOUT" tabindex="7" data-languagetext="punch '
+                'ou',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Punch Out',
+  'title_text': '',
+  'type': 'submit',
+  'value': '',
+  'visible': True,
+  'width': 145.4375,
+  'x': 1072.7249755859375,
+  'y': 433.0874938964844},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'pt20 w50 text-center'},
+  'class': 'pt20 w50 text-center',
+  'css_selector': 'div.pt20',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 35.20000076293945,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="pt20 w50 text-center">\n'
+                '                                    <a href="#" '
+                'class="forgotPassword multilingual_h"',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Unlock Account',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 915.1625366210938,
+  'y': 465.25},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'forgotPassword multilingual_h',
+                 'data-languagetext': 'Unlock Account',
+                 'href': '#',
+                 'id': 'btnUnlock',
+                 'tabindex': '8'},
+  'class': 'forgotPassword multilingual_h',
+  'css_selector': '#btnUnlock',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': 'btnUnlock',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a href="#" class="forgotPassword multilingual_h" '
+                'id="btnUnlock" data-languagetext="Unlock Account" '
+                'tabindex="8">Unlock ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': 'Unlock Account',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 89.61250305175781,
+  'x': 946.1000366210938,
+  'y': 485.25},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'pt20 w50 text-center'},
+  'class': 'pt20 w50 text-center',
+  'css_selector': 'div.pt20',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 35.20000076293945,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="pt20 w50 text-center">\n'
+                '                                    <a href="#" '
+                'class="forgotPassword multilingual_h"',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 151.5,
+  'x': 1066.6624755859375,
+  'y': 465.25},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'forgotPassword multilingual_h',
+                 'data-languagetext': 'forgot password?',
+                 'href': '#',
+                 'id': 'btnForgot',
+                 'tabindex': '8'},
+  'class': 'forgotPassword multilingual_h',
+  'css_selector': '#btnForgot',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 14.40000057220459,
+  'id': 'btnForgot',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a href="#" class="forgotPassword multilingual_h" '
+                'id="btnForgot" data-languagetext="forgot password?" '
+                'tabindex="8">Forgo',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': 'Forgot Password?',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 105.5,
+  'x': 1089.6624755859375,
+  'y': 485.25},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'text-center'},
+  'class': 'text-center',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 30,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="text-center">\n'
+                '                            <a class="IOSImg vAlignMid" '
+                'href="https://itunes.apple.com/in/app/',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 343,
+  'x': 895.1625366210938,
+  'y': 525.4500122070312},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'IOSImg vAlignMid',
+                 'href': 'https://itunes.apple.com/in/app/zinghr/id967984663?mt=8',
+                 'target': '_blank'},
+  'class': 'IOSImg vAlignMid',
+  'css_selector': 'a.iosimg',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 30,
+  'id': '',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a class="IOSImg vAlignMid" '
+                'href="https://itunes.apple.com/in/app/zinghr/id967984663?mt=8" '
+                'target="_blank"></a>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 30,
+  'x': 1034.1624755859375,
+  'y': 525.4500122070312},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'AndrImg vAlignMid ml5',
+                 'href': 'https://play.google.com/store/apps/details?id=com.zinghr.app&hl=en',
+                 'target': '_blank'},
+  'class': 'AndrImg vAlignMid ml5',
+  'css_selector': 'a.andrimg',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 30,
+  'id': '',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a class="AndrImg vAlignMid ml5" '
+                'href="https://play.google.com/store/apps/details?id=com.zinghr.app&amp;hl=en" '
+                'target="_',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 30,
+  'x': 1069.1624755859375,
+  'y': 525.4500122070312},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'chatboat-container'},
+  'class': 'chatboat-container',
+  'css_selector': 'div.chatboat-container',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 37.400001525878906,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="chatboat-container">\n'
+                '                <div class="box border primary chat-window">\n'
+                '                    <div c',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 270,
+  'x': 20,
+  'y': 627.6000366210938},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'box border primary chat-window'},
+  'class': 'box border primary chat-window',
+  'css_selector': 'div.box',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 37.400001525878906,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="box border primary chat-window">\n'
+                '                    <div class="box-title">\n'
+                '                        <h4 cla',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 270,
+  'x': 20,
+  'y': 627.6000366210938},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'box-title'},
+  'class': 'box-title',
+  'css_selector': 'div.box-title',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 35.79999923706055,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="box-title">\n'
+                '                        <h4 class="multilingual_h" '
+                'data-languagetext="chat with zingbot"><span c',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 268.3999938964844,
+  'x': 20.80000114440918,
+  'y': 628.4000244140625},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'chat with zingbot'},
+  'class': 'multilingual_h',
+  'css_selector': 'h4.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 20,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<h4 class="multilingual_h" data-languagetext="chat with '
+                'zingbot"><span class="chatChatImg vAlignMid multilingual_h" '
+                'data',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'h4',
+  'text': 'Chat with ZingBot',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 127.61250305175781,
+  'x': 30.80000114440918,
+  'y': 637.4249877929688},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'chatChatImg vAlignMid multilingual_h',
+                 'data-languagetext': ''},
+  'class': 'chatChatImg vAlignMid multilingual_h',
+  'css_selector': 'span.chatchatimg',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 20,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span class="chatChatImg vAlignMid multilingual_h" '
+                'data-languagetext=""></span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 20,
+  'x': 30.80000114440918,
+  'y': 637.4249877929688},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'tools'},
+  'class': 'tools',
+  'css_selector': 'div.tools',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 24,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="tools">\n'
+                '                            <a href="javascript:;" '
+                'class="expand">\n'
+                '                                <',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 25,
+  'x': 254.1999969482422,
+  'y': 636.4000244140625},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'expand', 'href': 'javascript:;'},
+  'class': 'expand',
+  'css_selector': 'a.expand',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 24,
+  'id': '',
+  'is_draggable': True,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<a href="javascript:;" class="expand">\n'
+                '                                <span class="chatArrDownImg '
+                'vAlignMid multilingua',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'a',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 20,
+  'x': 254.1999969482422,
+  'y': 636.4000244140625},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'chatArrDownImg vAlignMid multilingual_h',
+                 'data-languagetext': ''},
+  'class': 'chatArrDownImg vAlignMid multilingual_h',
+  'css_selector': 'a.expand',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 20,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span class="chatArrDownImg vAlignMid multilingual_h" '
+                'data-languagetext=""></span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 20,
+  'x': 254.1999969482422,
+  'y': 639.5750122070312},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'box-body big',
+                 'style': 'padding: 0; display: none;'},
+  'class': 'box-body big',
+  'css_selector': 'div.box-body',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="box-body big" style="padding: 0; display: '
+                'none;">\n'
+                '                        <div class="clearfix">\n'
+                '           ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'clearfix'},
+  'class': 'clearfix',
+  'css_selector': 'div.clearfix',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="clearfix">\n'
+                '                            <iframe id="botIframe" src="" '
+                'width="100%" frameborder="0" height="50',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'frameborder': '0',
+                 'height': '500px',
+                 'id': 'botIframe',
+                 'src': '',
+                 'width': '100%'},
+  'class': '',
+  'css_selector': '#botIframe',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'botIframe',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<iframe id="botIframe" src="" width="100%" frameborder="0" '
+                'height="500px"></iframe>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'iframe',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'divide-20'},
+  'class': 'divide-20',
+  'css_selector': 'div.divide-20',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="divide-20"></div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'modal fade',
+                 'data-backdrop': 'static',
+                 'id': 'OTPModal',
+                 'role': 'dialog'},
+  'class': 'modal fade',
+  'css_selector': '#OTPModal',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'OTPModal',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="OTPModal" class="modal fade" role="dialog" '
+                'data-backdrop="static">\n'
+                '        <div class="modal-dialog">\n'
+                '         ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': 'dialog',
+  'tag_name': 'div',
+  'text': '×\n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                                OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            Enter OTP sent on your registered '
+          'mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'modal-dialog'},
+  'class': 'modal-dialog',
+  'css_selector': 'div.modal-dialog',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="modal-dialog">\n'
+                '            <!-- Modal content-->\n'
+                '            <div class="modal-content" width="500px">\n'
+                '     ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '×\n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                                OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            Enter OTP sent on your registered '
+          'mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'modal-content', 'width': '500px'},
+  'class': 'modal-content',
+  'css_selector': 'div.modal-content',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="modal-content" width="500px">\n'
+                '                <div class="modal-body">\n'
+                '                    <button type="but',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '×\n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                                OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            Enter OTP sent on your registered '
+          'mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'modal-body'},
+  'class': 'modal-body',
+  'css_selector': 'div.modal-body',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="modal-body">\n'
+                '                    <button type="button" class="close '
+                'multilingual_h" data-dismiss="modal" dat',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '×\n'
+          '                    \n'
+          '                        \n'
+          '                            \n'
+          '                                \n'
+          '                                OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            Enter OTP sent on your registered '
+          'mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'close multilingual_h',
+                 'data-dismiss': 'modal',
+                 'data-languagetext': '×',
+                 'type': 'button'},
+  'class': 'close multilingual_h',
+  'css_selector': 'button.close',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '×',
+  'outer_html': '<button type="button" class="close multilingual_h" '
+                'data-dismiss="modal" data-languagetext="×">×</button>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': '×',
+  'title_text': '',
+  'type': 'button',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<center>\n'
+                '                        <div style="display: inline-flex">\n'
+                '                            <div class="formTextFiel',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'center',
+  'text': 'OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP\n'
+          '                            \n'
+          '                        \n'
+          '                        \n'
+          '                            Enter OTP sent on your registered '
+          'mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'style': 'display: inline-flex'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div style="display: inline-flex">\n'
+                '                            <div class="formTextField '
+                'formTextField-floating-label is',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'OTP\n'
+          '                            \n'
+          '                            \n'
+          '                                Submit\n'
+          '                                Resend OTP',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField formTextField-floating-label '
+                          'is-upgraded',
+                 'style': 'width: 175px'},
+  'class': 'formTextField formTextField-floating-label is-upgraded',
+  'css_selector': 'div.formtextfield',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="formTextField formTextField-floating-label '
+                'is-upgraded" style="width: 175px">\n'
+                '                              ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'OTP',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-input required numeric',
+                 'id': 'OTP',
+                 'maxlength': '6',
+                 'type': 'text'},
+  'class': 'formTextField-input required numeric',
+  'css_selector': '#OTP',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'OTP',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<input type="text" class="formTextField-input required '
+                'numeric" id="OTP" maxlength="6">',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'input',
+  'text': '',
+  'title_text': '',
+  'type': 'text',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'formTextField-label multilingual_h',
+                 'data-languagetext': 'otp',
+                 'for': 'sample2'},
+  'class': 'formTextField-label multilingual_h',
+  'css_selector': 'label.formtextfield-label',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label class="formTextField-label multilingual_h" '
+                'for="sample2" data-languagetext="otp">OTP</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'OTP',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'style': 'padding: 11px 0px 0px 30px;'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div style="padding: 11px 0px 0px 30px;">\n'
+                '                                <button type="button" '
+                'class="btn btn-default m',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Submit\n                                Resend OTP',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'btn btn-default multilingual_h',
+                 'data-languagetext': 'submit',
+                 'id': 'VerifyOTP',
+                 'type': 'button'},
+  'class': 'btn btn-default multilingual_h',
+  'css_selector': '#VerifyOTP',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'VerifyOTP',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Submit',
+  'outer_html': '<button type="button" class="btn btn-default multilingual_h" '
+                'id="VerifyOTP" data-languagetext="submit">Submit</button>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Submit',
+  'title_text': '',
+  'type': 'button',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'btn btn-default multilingual_h',
+                 'data-languagetext': 'resed otp',
+                 'id': 'ResendOTP',
+                 'type': 'button'},
+  'class': 'btn btn-default multilingual_h',
+  'css_selector': '#ResendOTP',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'ResendOTP',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Resend OTP',
+  'outer_html': '<button type="button" class="btn btn-default multilingual_h" '
+                'id="ResendOTP" data-languagetext="resed otp">Resend OTP</bu',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Resend OTP',
+  'title_text': '',
+  'type': 'button',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'style': 'font-size: 13px'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div style="font-size: 13px">\n'
+                '                            Enter OTP sent on your registered '
+                'mobile number.\n'
+                '             ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Enter OTP sent on your registered mobile number.',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'LCmodal',
+                 'id': 'lateComingModal',
+                 'role': 'dialog',
+                 'style': 'display:none'},
+  'class': 'LCmodal',
+  'css_selector': '#lateComingModal',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'lateComingModal',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div id="lateComingModal" class="LCmodal" '
+                'style="display:none" role="dialog">\n'
+                '\n'
+                '        <div class="LCmodal-content">\n'
+                '   ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': 'dialog',
+  'tag_name': 'div',
+  'text': 'Late Coming Reason\n'
+          '                ×\n'
+          '            \n'
+          '            \n'
+          '                \n'
+          '                *  Reason is required\n'
+          '                Submit',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'LCmodal-content'},
+  'class': 'LCmodal-content',
+  'css_selector': 'div.lcmodal-content',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="LCmodal-content">\n'
+                '            <div class="LCmodal-header">\n'
+                '                <label for="reason" class="multil',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Late Coming Reason\n'
+          '                ×\n'
+          '            \n'
+          '            \n'
+          '                \n'
+          '                *  Reason is required\n'
+          '                Submit',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'LCmodal-header'},
+  'class': 'LCmodal-header',
+  'css_selector': 'div.lcmodal-header',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="LCmodal-header">\n'
+                '                <label for="reason" class="multilingual_h" '
+                'data-languagetext="late coming r',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Late Coming Reason\n                ×',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'late coming reason',
+                 'for': 'reason'},
+  'class': 'multilingual_h',
+  'css_selector': 'label.multilingual_h',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<label for="reason" class="multilingual_h" '
+                'data-languagetext="late coming reason">Late Coming '
+                'Reason</label>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'label',
+  'text': 'Late Coming Reason',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'LCclose multilingual_h', 'data-languagetext': '×'},
+  'class': 'LCclose multilingual_h',
+  'css_selector': 'span.lcclose',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span class="LCclose multilingual_h" '
+                'data-languagetext="×">×</span>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '×',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'LCmodal-body', 'style': 'min-height:130px;'},
+  'class': 'LCmodal-body',
+  'css_selector': 'div.lcmodal-body',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="LCmodal-body" style="min-height:130px;">\n'
+                '                <textarea type="text" id="LCreason" rows="4" '
+                'style=',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '*  Reason is required\n                Submit',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'LCreason',
+                 'rows': '4',
+                 'style': 'background:transparent;',
+                 'type': 'text'},
+  'class': '',
+  'css_selector': '#LCreason',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'LCreason',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<textarea type="text" id="LCreason" rows="4" '
+                'style="background:transparent;"></textarea>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'textarea',
+  'text': '',
+  'title_text': '',
+  'type': 'textarea',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': '*  reason is required',
+                 'id': 'LCreasonError',
+                 'style': 'color: red; display: none; font-size:small;'},
+  'class': 'multilingual_h',
+  'css_selector': '#LCreasonError',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'LCreasonError',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<span id="LCreasonError" style="color: red; display: none; '
+                'font-size:small;" class="multilingual_h" data-languagetext="*',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'span',
+  'text': '*  Reason is required',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'multilingual_h',
+                 'data-languagetext': 'submit',
+                 'id': 'submitLCReason'},
+  'class': 'multilingual_h',
+  'css_selector': '#submitLCReason',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'submitLCReason',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'Submit',
+  'outer_html': '<button id="submitLCReason" class="multilingual_h" '
+                'data-languagetext="submit">Submit</button>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'button',
+  'text': 'Submit',
+  'title_text': '',
+  'type': 'submit',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': '../../JQuery/Authentication/Login/LoginBundle.js?v=6'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script '
+                'src="../../JQuery/Authentication/Login/LoginBundle.js?v=6"></script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                "        var HashKey = '34bc87df4aa2cc278f88630bd6ffc4d5';\n"
+                '    </script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': "var HashKey = '34bc87df4aa2cc278f88630bd6ffc4d5';",
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': '../../JQuery/forge/forge.all.min.js'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script src="../../JQuery/forge/forge.all.min.js"></script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script>\n'
+                '        var isCustomCaptcha = 0;\n'
+                '        var generateval = '
+                "'6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl';\n"
+                '        ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': 'var isCustomCaptcha = 0;\n'
+          '        var generateval = '
+          "'6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl';\n"
+          '        if (isCustomCaptcha == undefined || isCustomCaptcha == '
+          'null) {\n'
+          '            isCustomCaptcha = 0;\n'
+          '\n'
+          '         }\n'
+          '         if (isCustomCaptcha == 1) {\n'
+          "             $('#dvCustom').show();\n"
+          "             $('#dvgoogle').hide();\n"
+          '             grecaptcha = undefined;\n'
+          '             console.log("google is blocked !!!!");\n'
+          '         } else {\n'
+          '             document.write("<script '
+          'src=\'https://www.google.com/recaptcha/api.js?render=" + '
+          '\'6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl\' + "\'> <\\/script>");\n'
+          '         }',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': 'https://www.google.com/recaptcha/api.js?render=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script '
+                'src="https://www.google.com/recaptcha/api.js?render=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl"> '
+                '</script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script>document.write("<script '
+                "src='../../JQuery/Authentication/Login/Login.js?v=218' "
+                'id=\'LoginScript\'> <\\/script>"); <',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': 'document.write("<script '
+          "src='../../JQuery/Authentication/Login/Login.js?v=218' "
+          'id=\'LoginScript\'> <\\/script>");',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'id': 'LoginScript',
+                 'src': '../../JQuery/Authentication/Login/Login.js?v=218'},
+  'class': '',
+  'css_selector': '#LoginScript',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': 'LoginScript',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script '
+                'src="../../JQuery/Authentication/Login/Login.js?v=218" '
+                'id="LoginScript"> </script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'src': '../../JQuery/Multilingual/Common.js?v=6.1'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script '
+                'src="../../JQuery/Multilingual/Common.js?v=6.1"></script>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                '         var onloadCallback = function () {\n'
+                '             if (isCustomCaptcha == 0) {\n'
+                '   ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': 'var onloadCallback = function () {\n'
+          '             if (isCustomCaptcha == 0) {\n'
+          '                 '
+          "loadcap('6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl');\n"
+          '             }\n'
+          '         };',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'type': 'text/javascript'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<script type="text/javascript">\n'
+                "        var Subsallowed = 'encqa|nonencqa|enc1000|test20';\n"
+                '        jQuery(document).read',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'script',
+  'text': "var Subsallowed = 'encqa|nonencqa|enc1000|test20';\n"
+          '        jQuery(document).ready(function ($) {\n'
+          '            if (document.domain.split(\'.\').pop() == "au") {\n'
+          '                $(\'#dvEmailId\').html("support@zinghr.com.au");\n'
+          '                $(\'.footerCopyright\').html("ZingHR is brought to '
+          'you by Cnergyis Australia Pvt. Ltd. (www.cnergyis.com)® Copyright © '
+          '2021");\n'
+          '            }\n'
+          '            if (document.domain == "localhost" || document.domain '
+          '== "portal.zinghr.ae" || document.domain == "dev.zinghr.com" || '
+          'document.domain == "preprod.zinghr.com" || document.domain == '
+          '"qa.zinghr.com") {\n'
+          '                var sel = getCookie("language");\n'
+          "                $('select').find('option[value=' + sel + "
+          "']').attr('selected', 'selected');\n"
+          "                $('#drpLanguageList').css('display', 'block');\n"
+          '            }\n'
+          '            translateOptions();\n'
+          '            GetSetLanguage();\n'
+          '            setTimeout(function () { CheckCpt(); }, 500);\n'
+          '            setTimeout(function () { $("#btnReCap").click(); }, '
+          '500);\n'
+          '        });\n'
+          '        function CheckCpt() {\n'
+          '            if (typeof (grecaptcha) == "undefined" || typeof '
+          '(grecaptcha.render) == "undefined") {\n'
+          "                $('#dvCustom').show();\n"
+          "                $('#dvgoogle').hide();\n"
+          '                console.log("google is blocked !!!!");\n'
+          '            }\n'
+          '        }\n'
+          '\n'
+          "        jQuery('.box .tools .collapse, .box .tools "
+          ".expand').click(function () {\n"
+          '            var el = '
+          'jQuery(this).parents(".box").children(".box-body");\n'
+          '            if (jQuery(this).hasClass("collapse")) {\n'
+          '                '
+          'jQuery(this).removeClass("collapse").addClass("expand");\n'
+          '                var i = jQuery(this).children(".chatArrUpImg");\n'
+          '                '
+          'i.removeClass("chatArrUpImg").addClass("chatArrDownImg");\n'
+          '                el.slideUp(500);\n'
+          '            } else {\n'
+          '                $("#botIframe").attr("src", '
+          '"https://webchat.botframework.com/embed/zinghr?s=JuoC5SCriW4.cwA.1ck.lGEempJdj-o0-iabxsBMnNb8yImtNbJLmGj49P0LXuM");\n'
+          '                '
+          'jQuery(this).removeClass("expand").addClass("collapse");\n'
+          '                var i = jQuery(this).children(".chatArrDownImg");\n'
+          '                '
+          'i.removeClass("chatArrDownImg").addClass("chatArrUpImg");\n'
+          '                el.slideDown(500);\n'
+          '            }\n'
+          '        });\n'
+          '\n'
+          '        $("#btnReCap").click(function () {\n'
+          "            $('#miniBrowser').attr('src', 'Captcha.aspx');\n"
+          '            return false;\n'
+          '        });\n'
+          '\n'
+          '        $(".showpass").click(function () {\n'
+          '            $(this).toggleClass("hide-pass");\n'
+          "            var input = $('#txtPassword');\n"
+          '            if (input.attr("type") == "password") {\n'
+          '                input.attr("type", "text");\n'
+          '            } else {\n'
+          '                input.attr("type", "password");\n'
+          '            }\n'
+          '        });',
+  'title_text': '',
+  'type': 'text/javascript',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div>\n'
+                '                        <div id="ocrModal" style="position: '
+                'fixed; top: 40%; left: 50%; transform: translate(-50%,',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': 'Select Page:\n'
+          '                            zing2zing3\n'
+          '                            Enrich\n'
+          '                            Close\n'
+          '                            Close Browser\n'
+          '                            ⏳ Enrichment in progress…',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 1280,
+  'x': 0,
+  'y': 720},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div><div class="grecaptcha-badge" data-style="bottomright" '
+                'style="width: 256px; height: 60px; display: block; transitio',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 1280,
+  'x': 0,
+  'y': 720},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'grecaptcha-badge',
+                 'data-style': 'bottomright',
+                 'style': 'width: 256px; height: 60px; display: block; '
+                          'transition: right 0.3s; position: fixed; bottom: '
+                          '14px; right: -186px; box-shadow: gray 0px 0px 5px; '
+                          'border-radius: 2px; overflow: hidden;'},
+  'class': 'grecaptcha-badge',
+  'css_selector': 'div.grecaptcha-badge',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 60,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="grecaptcha-badge" data-style="bottomright" '
+                'style="width: 256px; height: 60px; display: block; '
+                'transition: ri',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 256,
+  'x': 1210,
+  'y': 646},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'grecaptcha-logo'},
+  'class': 'grecaptcha-logo',
+  'css_selector': 'div.grecaptcha-logo',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 64,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="grecaptcha-logo"><iframe title="reCAPTCHA" '
+                'width="256" height="60" role="presentation" '
+                'name="a-92dozrup1t9" ',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 256,
+  'x': 1210,
+  'y': 646},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'frameborder': '0',
+                 'height': '60',
+                 'name': 'a-92dozrup1t9',
+                 'role': 'presentation',
+                 'sandbox': 'allow-forms allow-popups allow-same-origin '
+                            'allow-scripts allow-top-navigation allow-modals '
+                            'allow-popups-to-escape-sandbox '
+                            'allow-storage-access-by-user-activation',
+                 'scrolling': 'no',
+                 'src': 'https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdEClUaAAAAAB0YhxJoxHhDYQQGoIKooO2R0DFl&co=aHR0cHM6Ly9wb3J0YWwuemluZ2hyLmNvbTo0NDM.&hl=en&v=79clEdOi5xQbrrpL2L8kGmK3&size=invisible&anchor-ms=20000&execute-ms=30000&cb=xldwbq14yjse',
+                 'title': 'reCAPTCHA',
+                 'width': '256'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 60,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': 'reCAPTCHA',
+  'outer_html': '<iframe title="reCAPTCHA" width="256" height="60" '
+                'role="presentation" name="a-92dozrup1t9" frameborder="0" '
+                'scrolling="no',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': 'presentation',
+  'tag_name': 'iframe',
+  'text': '',
+  'title_text': 'reCAPTCHA',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 256,
+  'x': 1210,
+  'y': 646},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'grecaptcha-error'},
+  'class': 'grecaptcha-error',
+  'css_selector': 'div.grecaptcha-error',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<div class="grecaptcha-error"></div>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'div',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': True,
+  'width': 256,
+  'x': 1210,
+  'y': 710},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'class': 'g-recaptcha-response',
+                 'id': 'g-recaptcha-response-100000',
+                 'name': 'g-recaptcha-response',
+                 'style': 'width: 250px; height: 40px; border: 1px solid '
+                          'rgb(193, 193, 193); margin: 10px 25px; padding: '
+                          '0px; resize: none; display: none;'},
+  'class': 'g-recaptcha-response',
+  'css_selector': '#g-recaptcha-response-100000',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': True,
+  'enable': True,
+  'height': 0,
+  'id': 'g-recaptcha-response-100000',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<textarea id="g-recaptcha-response-100000" '
+                'name="g-recaptcha-response" class="g-recaptcha-response" '
+                'style="width: 250px;',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'textarea',
+  'text': '',
+  'title_text': '',
+  'type': 'textarea',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0},
+ {'alt_text': '',
+  'aria_label': '',
+  'attributes': {'style': 'display: none;'},
+  'class': '',
+  'css_selector': '',
+  'data_cy': '',
+  'data_qa': '',
+  'data_test': '',
+  'data_testid': '',
+  'editable': False,
+  'enable': True,
+  'height': 0,
+  'id': '',
+  'is_draggable': False,
+  'is_droppable': False,
+  'label_text': '',
+  'outer_html': '<iframe style="display: none;"></iframe>',
+  'page_name': 'zing3',
+  'placeholder': '',
+  'role': '',
+  'tag_name': 'iframe',
+  'text': '',
+  'title_text': '',
+  'type': '',
+  'value': '',
+  'visible': False,
+  'width': 0,
+  'x': 0,
+  'y': 0}]

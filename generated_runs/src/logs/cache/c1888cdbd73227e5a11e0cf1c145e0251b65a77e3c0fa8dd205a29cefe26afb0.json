@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "story": "Given I navigate to \"https://zingnext.zinghr.com/portal\"\nAnd I enter \"testhouse\" in the company code field\nAnd I enter \"THI25021303\" in \"Employee Code\"\nAnd I enter \"Nagachetan1819!\" in \"Password\"\nAnd I click on \"Login\" button\nAnd I click on the profile icon\nAnd I click on \"My Profile\" button\nAnd I click on \"View Full Profile\" button",
+    "test_type": "ui",
+    "site_url": "https://zingnext.zinghr.com/portal",
+    "model": "gpt-4o",
+    "method_map_hash": "7edf35248d43a1ec8620a708a84160ae014c9312aa937810a6bc3339e9171931",
+    "prompt_hash": "5498dd090fc46a71e66dfb271eeed0496ceb668ef6b11e71204a33b721bac6f0"
+  },
+  "code": "def test_positive_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    fill_text(page, \"Company Code\", \"testhouse\")\n    fill_text(page, \"Employee Code\", \"THI25021303\")\n    fill_text(page, \"Password\", \"Nagachetan1819!\")\n    click_button(page, \"Login\")\n    page.zing2.click_profile_icon()\n    click_button(page, \"My Profile\")\n    click_button(page, \"View Full Profile\")\n\ndef test_negative_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    fill_text(page, \"Company Code\", \"wrongcode\")\n    fill_text(page, \"Employee Code\", \"WRONGCODE\")\n    fill_text(page, \"Password\", \"WrongPassword!\")\n    click_button(page, \"Login\")\n    expect(page).to_have_url(\"https://zingnext.zinghr.com/portal\")  # Assuming it stays on the same page\n\ndef test_edge_feature(page):\n    page.goto(\"https://zingnext.zinghr.com/portal\")\n    fill_text(page, \"Company Code\", \"testhouse\")\n    fill_text(page, \"Employee Code\", \"THI25021303\")\n    fill_text(page, \"Password\", \"Nagachetan1819!@#$%^&*()_+\")\n    click_button(page, \"Login\")\n    page.zing2.click_profile_icon()\n    click_button(page, \"My Profile\")\n    click_button(page, \"View Full Profile\")"
+}
