@@ -1,0 +1,93 @@
+{
+  "runs": [
+    {
+      "id": "a8d6071753f343ea81ca74c3f4b40ae8",
+      "timestamp": "2026-03-26T07:19:18Z",
+      "total": 1,
+      "duration": 188.32,
+      "status_counts": {
+        "failed": 1
+      },
+      "tests": [
+        {
+          "name": "TS_002_TC_001_user_login_attempt_positive",
+          "status": "failed",
+          "duration": 188.32,
+          "self_healing_actions": 0,
+          "feature": "General",
+          "error_message": "CAPTCHA manual input timeout."
+        }
+      ],
+      "self_healing_actions": 0,
+      "self_healing_saved": 0,
+      "self_healing_tests": 0,
+      "pass_rate": 0.0,
+      "self_healing_save_rate": 0.0,
+      "feature_summary": [
+        {
+          "name": "General",
+          "runs": 1,
+          "pass": 0,
+          "fail": 1,
+          "broken": 0,
+          "healing_actions": 0
+        }
+      ],
+      "feature_duration": {
+        "General": 188.32
+      },
+      "feature_healing_progress": [
+        {
+          "name": "General",
+          "healed_steps": 0,
+          "total_steps": 5,
+          "tests": 1
+        }
+      ],
+      "healing_strategies": {},
+      "healing_failed_tests": 0,
+      "error_causes": {
+        "CAPTCHA manual input timeout.": 1
+      }
+    }
+  ],
+  "tests": {
+    "TS_002_TC_001_user_login_attempt_positive": {
+      "name": "TS_002_TC_001_user_login_attempt_positive",
+      "runs": [
+        {
+          "timestamp": "2026-03-26T07:19:18Z",
+          "status": "failed"
+        }
+      ],
+      "last_status": "failed",
+      "failures": 1,
+      "passes": 0,
+      "flaky_score": 0,
+      "healing_actions": 0
+    }
+  },
+  "features": {
+    "General": {
+      "name": "General",
+      "runs": 1,
+      "pass": 0,
+      "fail": 1,
+      "broken": 0,
+      "healing_actions": 0
+    }
+  },
+  "errors": {
+    "CAPTCHA manual input timeout.": 1
+  },
+  "healing_strategies": {},
+  "feature_healing": {
+    "General": {
+      "name": "General",
+      "healed_steps": 0,
+      "total_steps": 5,
+      "runs": 1
+    }
+  },
+  "last_updated": "2026-03-26T07:19:18Z"
+}

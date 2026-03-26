@@ -1,0 +1,19 @@
+
+[ui_runner] Running test: TS_002_TC_001_user_login_attempt_positive...
+
+[ui_runner] No storage_state file found. Expected: C:\Users\rswap\OneDrive\Desktop\project\testify-automator-ai\backend\organizations\manoj\142-abcd\auth\storage.json
+[SmartAI][SemanticEncoder] Using OpenAI embeddings: text-embedding-3-small
+[SmartAI] Page successfully patched with locator wrappers.
+
+[ui_runner] TS_002_TC_001_user_login_attempt_positive: FAIL
+Details: CAPTCHA manual input timeout.
+
+
+[ui_runner] Skipping TS_002_TC_002_user_login_attempt_negative (tag filter)
+
+
+[ui_runner] Skipping TS_002_TC_003_user_login_attempt_edge (tag filter)
+
+
+[ui_runner] Summary: 1 test(s) failed.
+

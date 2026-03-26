@@ -1,0 +1,6 @@
+{
+  "jira_key": null,
+  "user_story": "Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login\nAnd I enter \"Hony\" in \"User Id\" field\nAnd I enter \"Vaish@1234\" in \"Password\" field\nAnd I capture Captcha and I enter in \"Captcha\" field\nAnd I click on \"Sign In\" button",
+  "acceptance_criteria": [],
+  "site_url": "https://pilot.surepay.ndml.in/merchant-online/#/login"
+}

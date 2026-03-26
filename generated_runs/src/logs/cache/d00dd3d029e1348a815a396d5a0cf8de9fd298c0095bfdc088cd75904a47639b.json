@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "story": "Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login\nAnd I enter \"Hony\" in \"User Id\" field\nAnd I enter \"Vaish@1234\" in \"Password\" field\nAnd I click on \"Sign In\" button",
+    "test_type": "ui",
+    "site_url": "https://pilot.surepay.ndml.in/merchant-online/#/login",
+    "model": "gpt-4o",
+    "method_map_hash": "27116e20cd5de08998d523973b0e73366e7b24985d617c7ec76004445aeca523",
+    "prompt_hash": "8b2766b3517616ffd47cad03a8e103698e4997c2fe7e0e1c765c232a0e8421ce"
+  },
+  "code": "def test_positive_feature(page):\n    page.goto(\"https://pilot.surepay.ndml.in/merchant-online/#/login\")\n    page.mcs.enter_user_id(\"Hony\")\n    page.mcs.enter_password(\"Vaish@1234\")\n    page.mcs.click_sign_in()\n\ndef test_negative_feature(page):\n    page.goto(\"https://pilot.surepay.ndml.in/merchant-online/#/login\")\n    page.mcs.enter_user_id(\"InvalidUser\")\n    page.mcs.enter_password(\"WrongPassword\")\n    page.mcs.click_sign_in()\n    # Assuming the page should not navigate away or show an error message\n\ndef test_edge_feature(page):\n    page.goto(\"https://pilot.surepay.ndml.in/merchant-online/#/login\")\n    enter_user_id(page, \"Hony\" * 10)  # Edge case: long user ID\n    page.mcs.enter_password(\"Vaish@1234\")\n    page.mcs.click_sign_in()\n    # Assuming the page should handle long input gracefully"
+}

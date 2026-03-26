@@ -1,0 +1,74 @@
+[
+  {
+    "id": "f4fa3f82-60ff-4140-97d2-918a06361825",
+    "document": "User Id",
+    "metadata": {
+      "external": false,
+      "type": "ocr",
+      "ocr_type": "textbox",
+      "page_name": "mcs",
+      "label_text": "User Id",
+      "unique_name": "mcs_user_id_textbox_user_id_field",
+      "placeholder": "User Id",
+      "intent": "user_id_field",
+      "element_id": "f4fa3f82-60ff-4140-97d2-918a06361825",
+      "dom_matched": false,
+      "project_id": 142,
+      "get_by_text": "User Id"
+    }
+  },
+  {
+    "id": "5064087d-a018-44ea-8eea-fb468e198921",
+    "document": "Password",
+    "metadata": {
+      "get_by_text": "Password",
+      "intent": "password_field",
+      "placeholder": "Password",
+      "page_name": "mcs",
+      "ocr_type": "textbox",
+      "element_id": "5064087d-a018-44ea-8eea-fb468e198921",
+      "label_text": "Password",
+      "project_id": 142,
+      "external": false,
+      "unique_name": "mcs_password_textbox_password_field",
+      "type": "ocr",
+      "dom_matched": false
+    }
+  },
+  {
+    "id": "a6be52a5-3e16-4c8d-ad4f-701a89eb999b",
+    "document": "Captcha",
+    "metadata": {
+      "project_id": 142,
+      "label_text": "Captcha",
+      "dom_matched": false,
+      "type": "ocr",
+      "get_by_text": "Captcha",
+      "external": false,
+      "element_id": "a6be52a5-3e16-4c8d-ad4f-701a89eb999b",
+      "intent": "captcha_field",
+      "page_name": "mcs",
+      "ocr_type": "textbox",
+      "unique_name": "mcs_captcha_textbox_captcha_field",
+      "placeholder": "Captcha"
+    }
+  },
+  {
+    "id": "7287f540-a573-4306-8015-4ee76a2286b2",
+    "document": "Sign In",
+    "metadata": {
+      "project_id": 142,
+      "ocr_type": "button",
+      "unique_name": "mcs_sign_in_button_sign_in_action",
+      "label_text": "Sign In",
+      "placeholder": "Sign In",
+      "page_name": "mcs",
+      "external": false,
+      "intent": "sign_in_action",
+      "type": "ocr",
+      "get_by_text": "Sign In",
+      "element_id": "7287f540-a573-4306-8015-4ee76a2286b2",
+      "dom_matched": false
+    }
+  }
+]
