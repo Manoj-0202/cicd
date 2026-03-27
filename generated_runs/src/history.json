@@ -1,68 +1,66 @@
 {
   "runs": [
     {
-      "id": "a8d6071753f343ea81ca74c3f4b40ae8",
-      "timestamp": "2026-03-26T07:19:18Z",
+      "id": "6f00192b91f14c55b8268b24bde8a6cf",
+      "timestamp": "2026-03-27T05:44:00Z",
       "total": 1,
-      "duration": 188.32,
+      "duration": 55.53,
       "status_counts": {
-        "failed": 1
+        "passed": 1
       },
       "tests": [
         {
-          "name": "TS_002_TC_001_user_login_attempt_positive",
-          "status": "failed",
-          "duration": 188.32,
+          "name": "TS_002_TC_001_add_new_customer_entry_positive",
+          "status": "passed",
+          "duration": 55.53,
           "self_healing_actions": 0,
           "feature": "General",
-          "error_message": "CAPTCHA manual input timeout."
+          "error_message": null
         }
       ],
       "self_healing_actions": 0,
       "self_healing_saved": 0,
       "self_healing_tests": 0,
-      "pass_rate": 0.0,
+      "pass_rate": 1.0,
       "self_healing_save_rate": 0.0,
       "feature_summary": [
         {
           "name": "General",
           "runs": 1,
-          "pass": 0,
-          "fail": 1,
+          "pass": 1,
+          "fail": 0,
           "broken": 0,
           "healing_actions": 0
         }
       ],
       "feature_duration": {
-        "General": 188.32
+        "General": 55.53
       },
       "feature_healing_progress": [
         {
           "name": "General",
           "healed_steps": 0,
-          "total_steps": 5,
+          "total_steps": 12,
           "tests": 1
         }
       ],
       "healing_strategies": {},
       "healing_failed_tests": 0,
-      "error_causes": {
-        "CAPTCHA manual input timeout.": 1
-      }
+      "error_causes": {}
     }
   ],
   "tests": {
-    "TS_002_TC_001_user_login_attempt_positive": {
-      "name": "TS_002_TC_001_user_login_attempt_positive",
+    "TS_002_TC_001_add_new_customer_entry_positive": {
+      "name": "TS_002_TC_001_add_new_customer_entry_positive",
       "runs": [
         {
-          "timestamp": "2026-03-26T07:19:18Z",
-          "status": "failed"
+          "timestamp": "2026-03-27T05:44:00Z",
+          "status": "passed"
         }
       ],
-      "last_status": "failed",
-      "failures": 1,
-      "passes": 0,
+      "last_status": "passed",
+      "failures": 0,
+      "passes": 1,
       "flaky_score": 0,
       "healing_actions": 0
     }
@@ -71,23 +69,21 @@
     "General": {
       "name": "General",
       "runs": 1,
-      "pass": 0,
-      "fail": 1,
+      "pass": 1,
+      "fail": 0,
       "broken": 0,
       "healing_actions": 0
     }
   },
-  "errors": {
-    "CAPTCHA manual input timeout.": 1
-  },
+  "errors": {},
   "healing_strategies": {},
   "feature_healing": {
     "General": {
       "name": "General",
       "healed_steps": 0,
-      "total_steps": 5,
+      "total_steps": 12,
       "runs": 1
     }
   },
-  "last_updated": "2026-03-26T07:19:18Z"
+  "last_updated": "2026-03-27T05:44:00Z"
 }

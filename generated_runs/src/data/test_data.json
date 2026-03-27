@@ -1,3 +1,5 @@
 {
-  "mcs": {}
+  "bank_addcustomer": {},
+  "bank_customer": {},
+  "bank_dashboard": {}
 }

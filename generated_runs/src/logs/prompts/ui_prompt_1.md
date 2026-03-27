@@ -11,13 +11,21 @@ PRIORITY ORDER:
 6. If a needed page-object method does not exist, generate real Playwright code instead of `page.some_page.some_missing_method()`
 
 USER STORY:
-Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login
-And I enter "Hony" in "User Id" field
-And I enter "Vaish@1234" in "Password" field
-And I click on "Sign In" button
+Given I am on the CRM dashboard on https://bank-buddy-crm-react.lovable.app/
+When I click the "Customers" button,
+And I click the "Add Customer" button,
+And I enter "John Doe" in the Full Name field,
+And I enter "john.doe@example.com" in the Email field,
+And I enter "1234567890" in the Phone Number field,
+And I select "Standard" for Account Type,
+And I enter "123 Main St, Anytown, USA" in the Address field,
+And I enter "Software Engineer" in the Occupation field,
+And I enter "75000" in the Annual Income field,
+And I enter "1000" in the Initial Deposit field,
+And I click the "Add Customer" button,
 
 SITE URL:
-https://pilot.surepay.ndml.in/merchant-online/#/login
+https://bank-buddy-crm-react.lovable.app/
 
 ==================================================
 CORE GENERATION POLICY
@@ -161,7 +169,7 @@ ABSOLUTE RULES
    - Do not output comments like `# Expect successful payment` or `# Invalid name` inside the generated tests
 
 7. **Every test must start with**
-   `page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")`
+   `page.goto("https://bank-buddy-crm-react.lovable.app/")`
 
 8. **Use exact story values**
    - If the story gives a value, use it exactly
@@ -444,21 +452,40 @@ def test_edge_feature(page):
 ==================================================
 PAGE OBJECT METHODS (ALLOWED POM METHODS)
 ==================================================
-# mcs:
+# bank_addcustomer:
 - def _find_frame_for_field(page, label=None, placeholder=None):
+- def _select_timeout_ms():
+- def _select_fast_mode():
+- def _select_by_label(page, label, value):
 - def _click_by_label(page, label):
 - def _enter_value(page, label, value, placeholder=None):
-- def enter_user_id(page, value):
-- def assert_enter_user_id(page, expected: str, timeout: int = 6000):
-- def assert_enter_user_id_visible(page, timeout: int = 6000):
-- def enter_password(page, value):
-- def assert_enter_password(page, expected: str, timeout: int = 6000):
-- def assert_enter_password_visible(page, timeout: int = 6000):
-- def enter_captcha(page, value):
-- def assert_enter_captcha(page, expected: str, timeout: int = 6000):
-- def assert_enter_captcha_visible(page, timeout: int = 6000):
-- def click_sign_in(page):
-- def assert_click_sign_in_visible(page, timeout: int = 6000):
+- def enter_full_name(page, value):
+- def assert_enter_full_name(page, expected: str, timeout: int = 6000):
+- def assert_enter_full_name_visible(page, timeout: int = 6000):
+- def enter_email(page, value):
+- def assert_enter_email(page, expected: str, timeout: int = 6000):
+- def assert_enter_email_visible(page, timeout: int = 6000):
+- def enter_phone_number(page, value):
+- def assert_enter_phone_number(page, expected: str, timeout: int = 6000):
+- def assert_enter_phone_number_visible(page, timeout: int = 6000):
+- def select_account_type(page, value):
+- def assert_select_account_type_visible(page, timeout: int = 6000):
+- def enter_address(page, value):
+- def assert_enter_address(page, expected: str, timeout: int = 6000):
+- def assert_enter_address_visible(page, timeout: int = 6000):
+- def enter_occupation(page, value):
+- def assert_enter_occupation(page, expected: str, timeout: int = 6000):
+- def assert_enter_occupation_visible(page, timeout: int = 6000):
+- def enter_annual_income(page, value):
+- def assert_enter_annual_income(page, expected: str, timeout: int = 6000):
+- def assert_enter_annual_income_visible(page, timeout: int = 6000):
+- def enter_initial_deposit(page, value):
+- def assert_enter_initial_deposit(page, expected: str, timeout: int = 6000):
+- def assert_enter_initial_deposit_visible(page, timeout: int = 6000):
+- def click_cancel(page):
+- def assert_click_cancel_visible(page, timeout: int = 6000):
+- def click_add_customer(page):
+- def assert_click_add_customer_visible(page, timeout: int = 6000):
 - def _ci(s):  # case-insensitive canonical
 - def _digits_only(s):
 - def _values_match(actual, expected):
@@ -468,16 +495,110 @@ PAGE OBJECT METHODS (ALLOWED POM METHODS)
 - def _dismiss_open_dropdowns(page):
 - def _placeholder_variants(label, placeholder=None):
 - def _xpath_literal(text):
+# bank_customer:
+- def _find_frame_for_field(page, label=None, placeholder=None):
 - def _select_timeout_ms():
 - def _select_fast_mode():
 - def _select_by_label(page, label, value):
+- def _click_by_label(page, label):
+- def _enter_value(page, label, value, placeholder=None):
+- def enter_search_customers_loans_transactions(page, value):
+- def assert_enter_search_customers_loans_transactions(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_loans_transactions_visible(page, timeout: int = 6000):
+- def click_dashboard(page):
+- def assert_click_dashboard_visible(page, timeout: int = 6000):
+- def click_customers(page):
+- def assert_click_customers_visible(page, timeout: int = 6000):
+- def click_loans(page):
+- def assert_click_loans_visible(page, timeout: int = 6000):
+- def click_transactions(page):
+- def assert_click_transactions_visible(page, timeout: int = 6000):
+- def click_tasks(page):
+- def assert_click_tasks_visible(page, timeout: int = 6000):
+- def click_reports(page):
+- def assert_click_reports_visible(page, timeout: int = 6000):
+- def click_analytics(page):
+- def assert_click_analytics_visible(page, timeout: int = 6000):
+- def click_settings(page):
+- def assert_click_settings_visible(page, timeout: int = 6000):
+- def enter_search_customers(page, value):
+- def assert_enter_search_customers(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_visible(page, timeout: int = 6000):
+- def click_john_doe(page):
+- def assert_click_john_doe_visible(page, timeout: int = 6000):
+- def click_export(page):
+- def assert_click_export_visible(page, timeout: int = 6000):
+- def click_create_customer(page):
+- def assert_click_create_customer_visible(page, timeout: int = 6000):
+- def click_filters(page):
+- def assert_click_filters_visible(page, timeout: int = 6000):
+- def click_edit_with_lovable(page):
+- def assert_click_edit_with_lovable_visible(page, timeout: int = 6000):
+- def _ci(s):  # case-insensitive canonical
+- def _digits_only(s):
+- def _values_match(actual, expected):
+- def _safe_input_value(locator):
+- def _check_by_label(page, label, checked=True):
+- def _safe_locator_text(locator):
+- def _dismiss_open_dropdowns(page):
+- def _placeholder_variants(label, placeholder=None):
+- def _xpath_literal(text):
+# bank_dashboard:
+- def _find_frame_for_field(page, label=None, placeholder=None):
+- def _select_timeout_ms():
+- def _select_fast_mode():
+- def _select_by_label(page, label, value):
+- def _click_by_label(page, label):
+- def _enter_value(page, label, value, placeholder=None):
+- def enter_search_customers_loans_transactions(page, value):
+- def assert_enter_search_customers_loans_transactions(page, expected: str, timeout: int = 6000):
+- def assert_enter_search_customers_loans_transactions_visible(page, timeout: int = 6000):
+- def click_dashboard(page):
+- def assert_click_dashboard_visible(page, timeout: int = 6000):
+- def click_customers(page):
+- def assert_click_customers_visible(page, timeout: int = 6000):
+- def click_loans(page):
+- def assert_click_loans_visible(page, timeout: int = 6000):
+- def click_transactions(page):
+- def assert_click_transactions_visible(page, timeout: int = 6000):
+- def click_tasks(page):
+- def assert_click_tasks_visible(page, timeout: int = 6000):
+- def click_reports(page):
+- def assert_click_reports_visible(page, timeout: int = 6000):
+- def click_analytics(page):
+- def assert_click_analytics_visible(page, timeout: int = 6000):
+- def click_settings(page):
+- def assert_click_settings_visible(page, timeout: int = 6000):
+- def click_john_doe(page):
+- def assert_click_john_doe_visible(page, timeout: int = 6000):
+- def click_export_report(page):
+- def assert_click_export_report_visible(page, timeout: int = 6000):
+- def click_edit_with_lovable(page):
+- def assert_click_edit_with_lovable_visible(page, timeout: int = 6000):
+- def _ci(s):  # case-insensitive canonical
+- def _digits_only(s):
+- def _values_match(actual, expected):
+- def _safe_input_value(locator):
+- def _check_by_label(page, label, checked=True):
+- def _safe_locator_text(locator):
+- def _dismiss_open_dropdowns(page):
+- def _placeholder_variants(label, placeholder=None):
+- def _xpath_literal(text):
 
 ==================================================
 EXTRA STORY STEP HINTS
 ==================================================
-    - [main] enter "Hony"
-    - [main] enter "Vaish@1234"
-    - [main] click "Sign In"
+    - [main] click "Customers"
+    - [main] click "Add Customer"
+    - [main] enter "John Doe"
+    - [main] enter "john.doe@example.com"
+    - [main] enter "1234567890"
+    - [main] select "Standard"
+    - [main] enter "123 Main St, Anytown, USA"
+    - [main] enter "Software Engineer"
+    - [main] enter "75000"
+    - [main] enter "1000"
+    - [main] click "Add Customer"
 
 ==================================================
 FINAL GENERATION INSTRUCTIONS

@@ -1,6 +1,6 @@
 {
   "jira_key": null,
-  "user_story": "Given I am on the https://pilot.surepay.ndml.in/merchant-online/#/login\nAnd I enter \"Hony\" in \"User Id\" field\nAnd I enter \"Vaish@1234\" in \"Password\" field\nAnd I capture Captcha and I enter in \"Captcha\" field\nAnd I click on \"Sign In\" button",
+  "user_story": "Given I am on the CRM dashboard on https://bank-buddy-crm-react.lovable.app/\nWhen I click the \"Customers\" button,\nAnd I click the \"Create Customer\" button,\nAnd I enter \"John Doe\" in the Full Name field,\nAnd I enter \"john.doe@example.com\" in the Email field,\nAnd I enter \"1234567890\" in the Phone Number field,\nAnd I select \"Standard\" for Account Type,\nAnd I enter \"123 Main St, Anytown, USA\" in the Address field,\nAnd I enter \"Software Engineer\" in the Occupation field,\nAnd I enter \"75000\" in the Annual Income field,\nAnd I enter \"1000\" in the Initial Deposit field,\nAnd I click the \"Add Customer\" button,",
   "acceptance_criteria": [],
-  "site_url": "https://pilot.surepay.ndml.in/merchant-online/#/login"
+  "site_url": "https://bank-buddy-crm-react.lovable.app/"
 }

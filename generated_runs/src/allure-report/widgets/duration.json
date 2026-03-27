@@ -1,1 +1,1 @@
-[{"uid":"9e49e32f2e0fee4f","name":"TS_002_TC_001_user_login_attempt_positive","time":{"start":1774509365398,"stop":1774509553721,"duration":188323},"status":"failed","severity":"normal"}]
+[{"uid":"3b629a5f23269bb7","name":"TS_002_TC_001_add_new_customer_entry_positive","time":{"start":1774590180300,"stop":1774590235833,"duration":55533},"status":"passed","severity":"normal"}]

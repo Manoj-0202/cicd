@@ -1,24 +1,44 @@
 def test_positive_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.mcs.enter_user_id("Hony")
-    page.mcs.enter_password("Vaish@1234")
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_create_customer()
+    page.bank_addcustomer.enter_full_name("John Doe")
+    page.bank_addcustomer.enter_email("john.doe@example.com")
+    page.bank_addcustomer.enter_phone_number("1234567890")
+    page.bank_addcustomer.select_account_type("Standard")
+    page.bank_addcustomer.enter_address("123 Main St, Anytown, USA")
+    page.bank_addcustomer.enter_occupation("Software Engineer")
+    page.bank_addcustomer.enter_annual_income("75000")
+    page.bank_addcustomer.enter_initial_deposit("1000")
+    page.bank_addcustomer.click_add_customer()
+    # Assuming a success message or redirection is expected, but not specified in the story
 
 def test_negative_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    page.mcs.enter_user_id("InvalidUser")
-    page.mcs.enter_password("WrongPassword")
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
-    # Assuming the page should not navigate away on failure
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_create_customer()
+    page.bank_addcustomer.enter_full_name("John Doe")
+    enter_email(page, "invalid-email")  # Invalid email format
+    page.bank_addcustomer.enter_phone_number("1234567890")
+    page.bank_addcustomer.select_account_type("Standard")
+    page.bank_addcustomer.enter_address("123 Main St, Anytown, USA")
+    page.bank_addcustomer.enter_occupation("Software Engineer")
+    page.bank_addcustomer.enter_annual_income("75000")
+    page.bank_addcustomer.enter_initial_deposit("1000")
+    page.bank_addcustomer.click_add_customer()
+    # Assuming an error message or validation failure is expected, but not specified in the story
 
 def test_edge_feature(page):
-    page.goto("https://pilot.surepay.ndml.in/merchant-online/#/login")
-    enter_user_id(page, "Hony1234567890")  # Edge case: long user ID
-    enter_password(page, "Vaish@1234!")    # Edge case: special character in password
-    # Captcha handling is not automatable without specific POM or external service
-    raise RuntimeError("Missing POM method for Captcha entry")
-    page.mcs.click_sign_in()
+    page.goto("https://bank-buddy-crm-react.lovable.app/")
+    page.bank_customer.click_customers()
+    page.bank_customer.click_create_customer()
+    page.bank_addcustomer.enter_full_name("John Doe")
+    page.bank_addcustomer.enter_email("john.doe@example.com")
+    enter_phone_number(page, "123456789012345")  # Edge case: longer phone number
+    page.bank_addcustomer.select_account_type("Standard")
+    page.bank_addcustomer.enter_address("123 Main St, Anytown, USA")
+    page.bank_addcustomer.enter_occupation("Software Engineer")
+    page.bank_addcustomer.enter_annual_income("75000")
+    page.bank_addcustomer.enter_initial_deposit("1000")
+    page.bank_addcustomer.click_add_customer()
+    # Assuming stable behavior or specific handling for long phone numbers
